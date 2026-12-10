@@ -313,6 +313,17 @@ export default {
       "chinese_aliases": []
     },
     {
+      "internal_name": "term_dread_retribution",
+      "english_name": "Dread Retribution",
+      "chinese_name": "银影天仇",
+      "english_aliases": [
+        "Dread Retribution"
+      ],
+      "chinese_aliases": [
+        "银影天仇"
+      ]
+    },
+    {
       "internal_name": "term_elimination_round",
       "english_name": "elimination round",
       "chinese_name": "淘汰赛",
@@ -495,6 +506,17 @@ export default {
         "main menu"
       ],
       "chinese_aliases": []
+    },
+    {
+      "internal_name": "term_maw_of_the_megalodon",
+      "english_name": "Maw of the Megalodon",
+      "chinese_name": "巨齿鲨之颚",
+      "english_aliases": [
+        "Maw of the Megalodon"
+      ],
+      "chinese_aliases": [
+        "巨齿鲨之颚"
+      ]
     },
     {
       "internal_name": "term_mmr",
@@ -690,6 +712,18 @@ export default {
       "chinese_aliases": []
     },
     {
+      "internal_name": "term_roshan",
+      "english_name": "Roshan",
+      "chinese_name": "肉山",
+      "english_aliases": [
+        "Roshan",
+        "Rosh"
+      ],
+      "chinese_aliases": [
+        "肉山"
+      ]
+    },
+    {
       "internal_name": "term_secret_shop",
       "english_name": "Secret Shop",
       "chinese_name": "神秘商店",
@@ -825,6 +859,17 @@ export default {
       ]
     },
     {
+      "internal_name": "term_trove_of_terror",
+      "english_name": "Trove of Terror",
+      "chinese_name": "惊世奇珍",
+      "english_aliases": [
+        "Trove of Terror"
+      ],
+      "chinese_aliases": [
+        "惊世奇珍"
+      ]
+    },
+    {
       "internal_name": "term_true_sight",
       "english_name": "true sight",
       "chinese_name": "真实视域",
@@ -870,6 +915,10 @@ export default {
     Axe: { chinese_aliases: ['斧子'] },
     'Ancient Apparition': { chinese_aliases: ['冰魂'] },
     Batrider: { chinese_aliases: ['蝙蝠'] },
+    'Bex & Bogg': {
+      english_aliases: ['Bex', 'Bogg', 'Bogg Shuggoth', 'Bex and Bogg'],
+      chinese_aliases: ['小贝'],
+    },
     Bloodseeker: { chinese_aliases: ['血魔'] },
     'Bounty Hunter': { chinese_aliases: ['赏金'] },
     Broodmother: { chinese_aliases: ['蜘蛛'] },

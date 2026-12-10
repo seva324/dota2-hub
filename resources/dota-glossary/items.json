@@ -80,7 +80,7 @@
     "id": 609,
     "internal_name": "item_aghanims_shard",
     "english_name": "Aghanim's Shard",
-    "chinese_name": "魔晶",
+    "chinese_name": "阿哈利姆魔晶",
     "neutral_tier": -1,
     "english_aliases": [
       "Aghanim's Shard",
@@ -433,7 +433,7 @@
     "internal_name": "item_demonicon",
     "english_name": "Book of the Dead",
     "chinese_name": "冥灵书",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -573,7 +573,7 @@
     "internal_name": "item_ceremonial_robe",
     "english_name": "Ceremonial Robe",
     "chinese_name": "祭礼长袍",
-    "neutral_tier": -1,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -629,7 +629,9 @@
     "chinese_name": "净化药水",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [
+      "小净化"
+    ]
   },
   {
     "id": 5,
@@ -654,7 +656,7 @@
     "internal_name": "item_cloak_of_flames",
     "english_name": "Cloak of Flames",
     "chinese_name": "火焰斗篷",
-    "neutral_tier": 2,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -776,7 +778,7 @@
     "internal_name": "item_dagger_of_ristul",
     "english_name": "Dagger of Ristul",
     "chinese_name": "瑞斯图尔尖匕",
-    "neutral_tier": 0,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -795,7 +797,7 @@
     "internal_name": "item_dandelion_amulet",
     "english_name": "Dandelion Amulet",
     "chinese_name": "蒲公英护符",
-    "neutral_tier": 3,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -833,7 +835,7 @@
     "internal_name": "item_dezun_bloodrite",
     "english_name": "Dezun Bloodrite",
     "chinese_name": "德尊血式",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -891,7 +893,7 @@
     "internal_name": "item_divine_regalia",
     "english_name": "Divine Regalia",
     "chinese_name": "天赐华冠",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -958,7 +960,7 @@
     "internal_name": "item_duelist_gloves",
     "english_name": "Duelist Gloves",
     "chinese_name": "决斗家手套",
-    "neutral_tier": 0,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1041,7 +1043,7 @@
     "internal_name": "item_enchanters_bauble",
     "english_name": "Enchanter's Bauble",
     "chinese_name": "附魔师之椟",
-    "neutral_tier": 3,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1068,7 +1070,7 @@
     "internal_name": "item_essence_ring",
     "english_name": "Essence Ring",
     "chinese_name": "精华指环",
-    "neutral_tier": 1,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1191,7 +1193,7 @@
     "internal_name": "item_fallen_sky",
     "english_name": "Fallen Sky",
     "chinese_name": "天崩",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1218,7 +1220,7 @@
     "internal_name": "item_flayers_bota",
     "english_name": "Flayer's Bota",
     "chinese_name": "剥皮血囊",
-    "neutral_tier": 3,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1236,7 +1238,7 @@
     "internal_name": "item_flicker",
     "english_name": "Flicker",
     "chinese_name": "闪灵",
-    "neutral_tier": -1,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1347,7 +1349,7 @@
     "internal_name": "item_giant_maul",
     "english_name": "Giant's Maul",
     "chinese_name": "巨人之槌",
-    "neutral_tier": 3,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1356,7 +1358,7 @@
     "internal_name": "item_giants_ring",
     "english_name": "Giant's Ring",
     "chinese_name": "巨人之戒",
-    "neutral_tier": -1,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1470,7 +1472,7 @@
     "internal_name": "item_gunpowder_gauntlets",
     "english_name": "Gunpowder Gauntlet",
     "chinese_name": "火药手套",
-    "neutral_tier": 2,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1491,7 +1493,7 @@
     "internal_name": "item_harmonizer",
     "english_name": "Harmonizer",
     "chinese_name": "协和",
-    "neutral_tier": 4,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1660,7 +1662,7 @@
     "internal_name": "item_idol_of_screeauk",
     "english_name": "Idol of Scree'auk",
     "chinese_name": "丝奎奥克神像",
-    "neutral_tier": 3,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1678,7 +1680,7 @@
     "internal_name": "item_imp_claw",
     "english_name": "Imp Claw",
     "chinese_name": "魔童之爪",
-    "neutral_tier": -1,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -1731,64 +1733,85 @@
     "id": 1000,
     "internal_name": "item_bottomless_chalice",
     "english_name": "item_bottomless_chalice",
-    "chinese_name": "item_bottomless_chalice",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 1801,
     "internal_name": "item_caster_rapier",
     "english_name": "item_caster_rapier",
-    "chinese_name": "item_caster_rapier",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 295,
     "internal_name": "item_greater_mango",
     "english_name": "item_greater_mango",
-    "chinese_name": "item_greater_mango",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 312,
     "internal_name": "item_horizon",
     "english_name": "item_horizon",
-    "chinese_name": "item_horizon",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 849,
     "internal_name": "item_mechanical_arm",
     "english_name": "item_mechanical_arm",
-    "chinese_name": "item_mechanical_arm",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 1610,
     "internal_name": "item_miniboss_minion_summoner",
     "english_name": "item_miniboss_minion_summoner",
-    "chinese_name": "item_miniboss_minion_summoner",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 1029,
     "internal_name": "item_super_blink",
     "english_name": "item_super_blink",
-    "chinese_name": "item_super_blink",
+    "chinese_name": "",
     "neutral_tier": -1,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "internal_only": true,
+    "note": "内部/未上线物品，无官方中文名",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 7,
@@ -1804,7 +1827,7 @@
     "internal_name": "item_jidi_pollen_bag",
     "english_name": "Jidi Pollen Bag",
     "chinese_name": "基迪花粉袋",
-    "neutral_tier": 2,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2048,7 +2071,7 @@
     "internal_name": "item_medallion_of_courage",
     "english_name": "Medallion of Courage",
     "chinese_name": "勇气勋章",
-    "neutral_tier": 1,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2075,7 +2098,7 @@
     "internal_name": "item_metamorphic_mandible",
     "english_name": "Metamorphic Mandible",
     "chinese_name": "变态上颚",
-    "neutral_tier": 3,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2093,7 +2116,7 @@
     "internal_name": "item_mind_breaker",
     "english_name": "Mind Breaker",
     "chinese_name": "智灭",
-    "neutral_tier": -1,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2102,7 +2125,7 @@
     "internal_name": "item_minotaur_horn",
     "english_name": "Minotaur Horn",
     "chinese_name": "恶牛角",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2201,7 +2224,9 @@
       "小死灵书",
       "大死灵书"
     ],
-    "deprecated": true
+    "deprecated": true,
+    "legacy": true,
+    "note": "7.x 已从游戏中移除的旧物品，官方 itemlist 不再收录"
   },
   {
     "id": 1159,
@@ -2291,7 +2316,7 @@
     "internal_name": "item_occult_bracelet",
     "english_name": "Occult Bracelet",
     "chinese_name": "玄奥手镯",
-    "neutral_tier": 0,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2428,7 +2453,7 @@
     "internal_name": "item_partisans_brand",
     "english_name": "Partisan's Brand",
     "chinese_name": "天游烙印",
-    "neutral_tier": 2,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2577,7 +2602,7 @@
     "internal_name": "item_poor_mans_shield",
     "english_name": "Poor Man's Shield",
     "chinese_name": "穷鬼盾",
-    "neutral_tier": 1,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2618,7 +2643,7 @@
     "internal_name": "item_prophets_pendulum",
     "english_name": "Prophet's Pendulum",
     "chinese_name": "先知灵摆",
-    "neutral_tier": 3,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2627,7 +2652,7 @@
     "internal_name": "item_psychic_headband",
     "english_name": "Psychic Headband",
     "chinese_name": "通灵头带",
-    "neutral_tier": 2,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2710,7 +2735,7 @@
     "internal_name": "item_rattlecage",
     "english_name": "Rattlecage",
     "chinese_name": "回响之笼",
-    "neutral_tier": 3,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2770,7 +2795,7 @@
     "internal_name": "item_revenants_brooch",
     "english_name": "Revenant's Brooch",
     "chinese_name": "英灵胸针",
-    "neutral_tier": -1,
+    "neutral_tier": 2,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2779,7 +2804,7 @@
     "internal_name": "item_riftshadow_prism",
     "english_name": "Riftshadow Prism",
     "chinese_name": "影墟棱晶",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -2963,7 +2988,7 @@
     "internal_name": "item_safety_bubble",
     "english_name": "Safety Bubble",
     "chinese_name": "安全泡泡",
-    "neutral_tier": -1,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3032,7 +3057,7 @@
     "internal_name": "item_searing_signet",
     "english_name": "Searing Signet",
     "chinese_name": "炽热纹章",
-    "neutral_tier": 1,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3041,7 +3066,7 @@
     "internal_name": "item_seeds_of_serenity",
     "english_name": "Seeds of Serenity",
     "chinese_name": "宁静种籽",
-    "neutral_tier": 1,
+    "neutral_tier": 0,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3220,7 +3245,7 @@
     "internal_name": "item_spellslinger",
     "english_name": "Spellslinger",
     "chinese_name": "咏咒之坠",
-    "neutral_tier": 2,
+    "neutral_tier": 1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3229,7 +3254,7 @@
     "internal_name": "item_spider_legs",
     "english_name": "Spider Legs",
     "chinese_name": "网虫腿",
-    "neutral_tier": 4,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3297,7 +3322,9 @@
     "chinese_name": "寂灭",
     "neutral_tier": 4,
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "legacy": true,
+    "note": "7.x 已从游戏中移除的旧物品（寂灭/强袭黯灭），官方 itemlist 不再收录"
   },
   {
     "id": 603,
@@ -3558,7 +3585,7 @@
     "internal_name": "item_pogo_stick",
     "english_name": "Tumbler's Toy",
     "chinese_name": "杂技玩具",
-    "neutral_tier": 1,
+    "neutral_tier": 0,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3585,7 +3612,7 @@
     "internal_name": "item_unrelenting_eye",
     "english_name": "Unrelenting Eye",
     "chinese_name": "不屈之眼",
-    "neutral_tier": 2,
+    "neutral_tier": -1,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3785,7 +3812,7 @@
     "internal_name": "item_heavy_blade",
     "english_name": "Witchbane",
     "chinese_name": "行巫之祸",
-    "neutral_tier": 4,
+    "neutral_tier": 3,
     "english_aliases": [],
     "chinese_aliases": []
   },
@@ -3850,6 +3877,1224 @@
     "chinese_name": "慧夜对剑",
     "neutral_tier": -1,
     "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 606,
+    "internal_name": "item_recipe_arcane_blink",
+    "english_name": "Arcane Blink Recipe",
+    "chinese_name": "图纸（秘奥闪光）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 607,
+    "internal_name": "item_recipe_swift_blink",
+    "english_name": "Swift Blink Recipe",
+    "chinese_name": "图纸（迅疾闪光）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 608,
+    "internal_name": "item_recipe_overwhelming_blink",
+    "english_name": "Overwhelming Blink Recipe",
+    "chinese_name": "图纸（盛势闪光）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 35,
+    "internal_name": "item_recipe_magic_wand",
+    "english_name": "Magic Wand Recipe",
+    "chinese_name": "图纸（魔杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1942,
+    "internal_name": "item_bloodslinger",
+    "english_name": "Bloodslinger",
+    "chinese_name": "血腥投带",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "血弹"
+    ],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 47,
+    "internal_name": "item_recipe_travel_boots",
+    "english_name": "Boots of Travel Recipe",
+    "chinese_name": "图纸（远行鞋）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1106,
+    "internal_name": "item_recipe_phylactery",
+    "english_name": "Phylactery Recipe",
+    "chinese_name": "图纸（灵匣）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1807,
+    "internal_name": "item_recipe_angels_demise",
+    "english_name": "Khanda Recipe",
+    "chinese_name": "图纸（绝刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1954,
+    "internal_name": "item_recipe_caduceus",
+    "english_name": "Caduceus Recipe",
+    "chinese_name": "图纸（双蛇杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1955,
+    "internal_name": "item_caduceus",
+    "english_name": "Caduceus",
+    "chinese_name": "双蛇杖",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 64,
+    "internal_name": "item_recipe_hand_of_midas",
+    "english_name": "Hand of Midas Recipe",
+    "chinese_name": "图纸（迈达斯之手）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 533,
+    "internal_name": "item_recipe_witch_blade",
+    "english_name": "Witch Blade Recipe",
+    "chinese_name": "图纸（巫师之刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 72,
+    "internal_name": "item_recipe_bracer",
+    "english_name": "Bracer Recipe",
+    "chinese_name": "图纸（护腕）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 74,
+    "internal_name": "item_recipe_wraith_band",
+    "english_name": "Wraith Band Recipe",
+    "chinese_name": "图纸（怨灵系带）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 76,
+    "internal_name": "item_recipe_null_talisman",
+    "english_name": "Null Talisman Recipe",
+    "chinese_name": "图纸（空灵挂件）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 78,
+    "internal_name": "item_recipe_mekansm",
+    "english_name": "Mekansm Recipe",
+    "chinese_name": "图纸（梅肯斯姆）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 80,
+    "internal_name": "item_recipe_vladmir",
+    "english_name": "Vladmir's Offering Recipe",
+    "chinese_name": "图纸（弗拉迪米尔的祭品）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1943,
+    "internal_name": "item_recipe_ristuls_devotion",
+    "english_name": "Ristul's Devotion Recipe",
+    "chinese_name": "图纸（瑞斯图尔的奉献）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 1944,
+    "internal_name": "item_ristuls_devotion",
+    "english_name": "Ristul's Devotion",
+    "chinese_name": "瑞斯图尔的奉献",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "里斯图之虔诚"
+    ],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 85,
+    "internal_name": "item_recipe_buckler",
+    "english_name": "Buckler Recipe",
+    "chinese_name": "图纸（玄冥盾牌）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 87,
+    "internal_name": "item_recipe_ring_of_basilius",
+    "english_name": "Ring of Basilius Recipe",
+    "chinese_name": "图纸（王者之戒）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 268,
+    "internal_name": "item_recipe_holy_locket",
+    "english_name": "Holy Locket Recipe",
+    "chinese_name": "图纸（圣洁吊坠）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 89,
+    "internal_name": "item_recipe_pipe",
+    "english_name": "Pipe of Insight Recipe",
+    "chinese_name": "图纸（洞察烟斗）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 91,
+    "internal_name": "item_recipe_urn_of_shadows",
+    "english_name": "Urn of Shadows Recipe",
+    "chinese_name": "图纸（影之灵龛）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 93,
+    "internal_name": "item_recipe_headdress",
+    "english_name": "Headdress Recipe",
+    "chinese_name": "图纸（恢复头巾）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 95,
+    "internal_name": "item_recipe_sheepstick",
+    "english_name": "Scythe of Vyse Recipe",
+    "chinese_name": "图纸（邪恶镰刀）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 97,
+    "internal_name": "item_recipe_orchid",
+    "english_name": "Orchid Malevolence Recipe",
+    "chinese_name": "图纸（紫怨）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 245,
+    "internal_name": "item_recipe_bloodthorn",
+    "english_name": "Bloodthorn Recipe",
+    "chinese_name": "图纸（血棘）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 99,
+    "internal_name": "item_recipe_cyclone",
+    "english_name": "Eul's Scepter Recipe",
+    "chinese_name": "图纸（Eul的神圣法杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 612,
+    "internal_name": "item_recipe_wind_waker",
+    "english_name": "Wind Waker Recipe",
+    "chinese_name": "图纸（风之杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 233,
+    "internal_name": "item_recipe_aether_lens",
+    "english_name": "Aether Lens Recipe",
+    "chinese_name": "图纸（以太透镜）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 101,
+    "internal_name": "item_recipe_force_staff",
+    "english_name": "Force Staff Recipe",
+    "chinese_name": "图纸（原力法杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 262,
+    "internal_name": "item_recipe_hurricane_pike",
+    "english_name": "Hurricane Pike Recipe",
+    "chinese_name": "图纸（飓风长戟）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 103,
+    "internal_name": "item_recipe_dagon",
+    "english_name": "Dagon Recipe",
+    "chinese_name": "图纸（达贡之神力）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 104,
+    "internal_name": "item_dagon",
+    "english_name": "Dagon",
+    "chinese_name": "达贡之神力",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 201,
+    "internal_name": "item_dagon_2",
+    "english_name": "Dagon",
+    "chinese_name": "达贡之神力",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 202,
+    "internal_name": "item_dagon_3",
+    "english_name": "Dagon",
+    "chinese_name": "达贡之神力",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 203,
+    "internal_name": "item_dagon_4",
+    "english_name": "Dagon",
+    "chinese_name": "达贡之神力",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 105,
+    "internal_name": "item_recipe_necronomicon",
+    "english_name": "Necronomicon Recipe",
+    "chinese_name": "图纸（死灵书）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 106,
+    "internal_name": "item_necronomicon",
+    "english_name": "Necronomicon",
+    "chinese_name": "死灵书",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 193,
+    "internal_name": "item_necronomicon_2",
+    "english_name": "Necronomicon",
+    "chinese_name": "死灵书",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 194,
+    "internal_name": "item_necronomicon_3",
+    "english_name": "Necronomicon",
+    "chinese_name": "死灵书",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 270,
+    "internal_name": "item_recipe_ultimate_scepter_2",
+    "english_name": "Aghanim's Blessing Recipe",
+    "chinese_name": "阿哈利姆福佑",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 109,
+    "internal_name": "item_recipe_refresher",
+    "english_name": "Refresher Orb Recipe",
+    "chinese_name": "图纸（刷新球）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 111,
+    "internal_name": "item_recipe_assault",
+    "english_name": "Assault Cuirass Recipe",
+    "chinese_name": "图纸（强袭胸甲）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 113,
+    "internal_name": "item_recipe_heart",
+    "english_name": "Heart of Tarrasque Recipe",
+    "chinese_name": "图纸（恐鳌之心）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 115,
+    "internal_name": "item_recipe_black_king_bar",
+    "english_name": "Black King Bar Recipe",
+    "chinese_name": "图纸（黑皇杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 118,
+    "internal_name": "item_recipe_shivas_guard",
+    "english_name": "Shiva's Guard Recipe",
+    "chinese_name": "图纸（希瓦的守护）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 120,
+    "internal_name": "item_recipe_bloodstone",
+    "english_name": "Bloodstone Recipe",
+    "chinese_name": "图纸（血精石）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 122,
+    "internal_name": "item_recipe_sphere",
+    "english_name": "Linken's Sphere Recipe",
+    "chinese_name": "图纸（林肯法球）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 221,
+    "internal_name": "item_recipe_lotus_orb",
+    "english_name": "Lotus Orb Recipe",
+    "chinese_name": "图纸（清莲宝珠）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 222,
+    "internal_name": "item_recipe_meteor_hammer",
+    "english_name": "Meteor Hammer Recipe",
+    "chinese_name": "图纸（陨星锤）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1945,
+    "internal_name": "item_recipe_starforge",
+    "english_name": "Starforge Recipe",
+    "chinese_name": "图纸（锻星炉）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 1946,
+    "internal_name": "item_starforge",
+    "english_name": "Starforge",
+    "chinese_name": "锻星炉",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "星铸"
+    ],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 224,
+    "internal_name": "item_recipe_nullifier",
+    "english_name": "Nullifier Recipe",
+    "chinese_name": "图纸（否决坠饰）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 255,
+    "internal_name": "item_recipe_aeon_disk",
+    "english_name": "Aeon Disk Recipe",
+    "chinese_name": "图纸（永恒之盘）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 258,
+    "internal_name": "item_recipe_kaya",
+    "english_name": "Kaya Recipe",
+    "chinese_name": "图纸（慧光）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 266,
+    "internal_name": "item_recipe_spirit_vessel",
+    "english_name": "Spirit Vessel Recipe",
+    "chinese_name": "图纸（魂之灵瓮）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1851,
+    "internal_name": "item_recipe_essence_distiller",
+    "english_name": "Essence Distiller Recipe",
+    "chinese_name": "图纸（精之灵器）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 243,
+    "internal_name": "item_recipe_crimson_guard",
+    "english_name": "Crimson Guard Recipe",
+    "chinese_name": "图纸（赤红甲）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 126,
+    "internal_name": "item_recipe_blade_mail",
+    "english_name": "Blade Mail Recipe",
+    "chinese_name": "图纸（刃甲）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 691,
+    "internal_name": "item_recipe_eternal_shroud",
+    "english_name": "Eternal Shroud Recipe",
+    "chinese_name": "图纸（永世法衣）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1853,
+    "internal_name": "item_recipe_consecrated_wraps",
+    "english_name": "Consecrated Wraps Recipe",
+    "chinese_name": "图纸（圣化护服）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1855,
+    "internal_name": "item_recipe_crellas_crozier",
+    "english_name": "Crella's Crozier Recipe",
+    "chinese_name": "图纸（克莱拉牧杖）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 132,
+    "internal_name": "item_recipe_rapier",
+    "english_name": "Divine Rapier Recipe",
+    "chinese_name": "图纸（圣剑）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 134,
+    "internal_name": "item_recipe_monkey_king_bar",
+    "english_name": "Monkey King Bar Recipe",
+    "chinese_name": "图纸（金箍棒）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 136,
+    "internal_name": "item_recipe_radiance",
+    "english_name": "Radiance Recipe",
+    "chinese_name": "图纸（辉耀）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 140,
+    "internal_name": "item_recipe_greater_crit",
+    "english_name": "Daedalus Recipe",
+    "chinese_name": "图纸（代达罗斯之殇）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 142,
+    "internal_name": "item_recipe_basher",
+    "english_name": "Skull Basher Recipe",
+    "chinese_name": "图纸（碎颅锤）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 144,
+    "internal_name": "item_recipe_bfury",
+    "english_name": "Battle Fury Recipe",
+    "chinese_name": "图纸（狂战斧）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 146,
+    "internal_name": "item_recipe_manta",
+    "english_name": "Manta Style Recipe",
+    "chinese_name": "图纸（幻影斧）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 148,
+    "internal_name": "item_recipe_lesser_crit",
+    "english_name": "Crystalys Recipe",
+    "chinese_name": "图纸（水晶剑）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 234,
+    "internal_name": "item_recipe_dragon_lance",
+    "english_name": "Dragon Lance Recipe",
+    "chinese_name": "图纸（魔龙枪）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 150,
+    "internal_name": "item_recipe_armlet",
+    "english_name": "Armlet of Mordiggian Recipe",
+    "chinese_name": "图纸（莫尔迪基安的臂章）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 248,
+    "internal_name": "item_recipe_silver_edge",
+    "english_name": "Silver Edge Recipe",
+    "chinese_name": "图纸（白银之锋）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 272,
+    "internal_name": "item_recipe_kaya_and_sange",
+    "english_name": "Kaya and Sange Recipe",
+    "chinese_name": "图纸（散慧对剑）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 274,
+    "internal_name": "item_recipe_yasha_and_kaya",
+    "english_name": "Yasha and Kaya Recipe",
+    "chinese_name": "图纸（慧夜对剑）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 155,
+    "internal_name": "item_recipe_satanic",
+    "english_name": "Satanic Recipe",
+    "chinese_name": "图纸（撒旦之邪力）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 157,
+    "internal_name": "item_recipe_mjollnir",
+    "english_name": "Mjollnir Recipe",
+    "chinese_name": "图纸（雷神之锤）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 159,
+    "internal_name": "item_recipe_skadi",
+    "english_name": "Eye of Skadi Recipe",
+    "chinese_name": "图纸（斯嘉蒂之眼）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 161,
+    "internal_name": "item_recipe_sange",
+    "english_name": "Sange Recipe",
+    "chinese_name": "图纸（散华）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 163,
+    "internal_name": "item_recipe_helm_of_the_dominator",
+    "english_name": "Helm of the Dominator Recipe",
+    "chinese_name": "图纸（支配头盔）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 633,
+    "internal_name": "item_recipe_helm_of_the_overlord",
+    "english_name": "Helm of the Overlord Recipe",
+    "chinese_name": "图纸（统御头盔）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 165,
+    "internal_name": "item_recipe_maelstrom",
+    "english_name": "Maelstrom Recipe",
+    "chinese_name": "图纸（漩涡）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1565,
+    "internal_name": "item_recipe_gungir",
+    "english_name": "Gleipnir Recipe",
+    "chinese_name": "图纸（缚灵索）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 169,
+    "internal_name": "item_recipe_yasha",
+    "english_name": "Yasha Recipe",
+    "chinese_name": "图纸（夜叉）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 171,
+    "internal_name": "item_recipe_mask_of_madness",
+    "english_name": "Mask of Madness Recipe",
+    "chinese_name": "图纸（疯狂面具）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 173,
+    "internal_name": "item_recipe_diffusal_blade",
+    "english_name": "Diffusal Blade Recipe",
+    "chinese_name": "图纸（净魂之刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1096,
+    "internal_name": "item_recipe_disperser",
+    "english_name": "Disperser Recipe",
+    "chinese_name": "图纸（散魂剑）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 175,
+    "internal_name": "item_recipe_ethereal_blade",
+    "english_name": "Ethereal Blade Recipe",
+    "chinese_name": "图纸（虚灵之刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 177,
+    "internal_name": "item_recipe_soul_ring",
+    "english_name": "Soul Ring Recipe",
+    "chinese_name": "图纸（灵魂之戒）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 179,
+    "internal_name": "item_recipe_arcane_boots",
+    "english_name": "Arcane Boots Recipe",
+    "chinese_name": "图纸（奥术鞋）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 228,
+    "internal_name": "item_recipe_octarine_core",
+    "english_name": "Octarine Core Recipe",
+    "chinese_name": "图纸（玲珑心）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 640,
+    "internal_name": "item_recipe_orb_of_corrosion",
+    "english_name": "Orb of Corrosion Recipe",
+    "chinese_name": "图纸（腐蚀之珠）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 599,
+    "internal_name": "item_recipe_falcon_blade",
+    "english_name": "Falcon Blade Recipe",
+    "chinese_name": "图纸（猎鹰战刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 597,
+    "internal_name": "item_recipe_mage_slayer",
+    "english_name": "Mage Slayer Recipe",
+    "chinese_name": "图纸（巫师之刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 184,
+    "internal_name": "item_recipe_ancient_janggo",
+    "english_name": "Drum of Endurance Recipe",
+    "chinese_name": "图纸（韧鼓）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 930,
+    "internal_name": "item_recipe_boots_of_bearing",
+    "english_name": "Boots of Bearing Recipe",
+    "chinese_name": "图纸（宽容之靴）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 227,
+    "internal_name": "item_recipe_solar_crest",
+    "english_name": "Solar Crest Recipe",
+    "chinese_name": "图纸（炎阳纹章）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1127,
+    "internal_name": "item_recipe_pavise",
+    "english_name": "Pavise Recipe",
+    "chinese_name": "图纸（长盾）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 189,
+    "internal_name": "item_recipe_veil_of_discord",
+    "english_name": "Veil of Discord Recipe",
+    "chinese_name": "图纸（纷争面纱）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1805,
+    "internal_name": "item_recipe_devastator",
+    "english_name": "Parasma Recipe",
+    "chinese_name": "图纸（圣斧）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 230,
+    "internal_name": "item_recipe_guardian_greaves",
+    "english_name": "Guardian Greaves Recipe",
+    "chinese_name": "图纸（卫士胫甲）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 205,
+    "internal_name": "item_recipe_rod_of_atos",
+    "english_name": "Rod of Atos Recipe",
+    "chinese_name": "图纸（阿托斯之棍）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 238,
+    "internal_name": "item_recipe_iron_talon",
+    "english_name": "Iron Talon Recipe",
+    "chinese_name": "图纸（寒铁钢爪）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 207,
+    "internal_name": "item_recipe_abyssal_blade",
+    "english_name": "Abyssal Blade Recipe",
+    "chinese_name": "图纸（深渊之刃）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 209,
+    "internal_name": "item_recipe_heavens_halberd",
+    "english_name": "Heaven's Halberd Recipe",
+    "chinese_name": "图纸（天堂之戟）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1947,
+    "internal_name": "item_recipe_skypiercer",
+    "english_name": "Skypiercer Recipe",
+    "chinese_name": "图纸（破天之矛）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 1948,
+    "internal_name": "item_skypiercer",
+    "english_name": "Skypiercer",
+    "chinese_name": "破天之矛",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "破天者"
+    ],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 213,
+    "internal_name": "item_recipe_tranquil_boots",
+    "english_name": "Tranquil Boots Recipe",
+    "chinese_name": "图纸（静谧之鞋）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 253,
+    "internal_name": "item_recipe_glimmer_cape",
+    "english_name": "Glimmer Cape Recipe",
+    "chinese_name": "图纸（微光披风）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 292,
+    "internal_name": "item_stygian_desolator",
+    "english_name": "Stygian Desolator",
+    "chinese_name": "寂灭",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 275,
+    "internal_name": "item_recipe_trident",
+    "english_name": "Trident Recipe",
+    "chinese_name": "图纸（三元重戟）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 317,
+    "internal_name": "item_recipe_fallen_sky",
+    "english_name": "Recipe: Fallen Sky",
+    "chinese_name": "图纸（天崩）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1101,
+    "internal_name": "item_recipe_harpoon",
+    "english_name": "Harpoon Recipe",
+    "chinese_name": "图纸（鱼叉）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1949,
+    "internal_name": "item_stone_of_recall",
+    "english_name": "Stone of Recall",
+    "chinese_name": "召回之石",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "回城石"
+    ],
+    "untranslated": true,
+    "note": "官方中文名未提供，保留英文",
+    "source": "datafeed:items:schinese",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "id": 1950,
+    "internal_name": "item_horn_of_battle",
+    "english_name": "Horn of Battle",
+    "chinese_name": "战斗号角",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1951,
+    "internal_name": "item_horn_of_battle_greater",
+    "english_name": "Greater Horn of Battle",
+    "chinese_name": "大战斗号角",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1715,
+    "internal_name": "item_recipe_specialists_array",
+    "english_name": "Specialist's Array Recipe",
+    "chinese_name": "图纸（行家阵列）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1857,
+    "internal_name": "item_recipe_hydras_breath",
+    "english_name": "Hydra's Breath Recipe",
+    "chinese_name": "图纸（怪蛇之息）",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1911,
+    "internal_name": "item_helm_of_the_hivemind",
+    "english_name": "Helm of the Hivemind",
+    "chinese_name": "虫巢思维头盔",
+    "neutral_tier": 3,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1884,
+    "internal_name": "item_claszian_timepiece",
+    "english_name": "Claszian Timepiece",
+    "chinese_name": "超维视界怀表",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "克拉兹安时计"
+    ],
+    "untranslated": true,
+    "note": "官方中文名未提供，保留英文",
+    "source": "datafeed:items:schinese",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "id": 1916,
+    "internal_name": "item_brick",
+    "english_name": "Brick",
+    "chinese_name": "板砖",
+    "neutral_tier": 1,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1917,
+    "internal_name": "item_balmhook",
+    "english_name": "Balmhook",
+    "chinese_name": "镇痛之钩",
+    "neutral_tier": 2,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "药钩"
+    ],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 1880,
+    "internal_name": "item_red_ledger",
+    "english_name": "Red Ledger",
+    "chinese_name": "悬红",
+    "neutral_tier": 0,
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1881,
+    "internal_name": "item_berserkers_hood",
+    "english_name": "Berserker's Hood",
+    "chinese_name": "狂战士头巾",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "狂战士兜帽"
+    ],
+    "untranslated": true,
+    "note": "官方中文名未提供，保留英文",
+    "source": "datafeed:items:schinese",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "id": 1882,
+    "internal_name": "item_vile_phial",
+    "english_name": "Vile Phial",
+    "chinese_name": "邪恶药瓶",
+    "neutral_tier": 2,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "恶毒药瓶"
+    ],
+    "source": "datafeed:itemlist:schinese",
+    "verified_at": "2026-11-22"
+  },
+  {
+    "id": 1883,
+    "internal_name": "item_nothl_sigil",
+    "english_name": "Nothl Sigil",
+    "chinese_name": "虚无徽记",
+    "neutral_tier": -1,
+    "english_aliases": [],
+    "chinese_aliases": [
+      "诺斯尔印记"
+    ],
+    "untranslated": true,
+    "note": "官方中文名未提供，保留英文",
+    "source": "datafeed:items:schinese",
+    "verified_at": "2026-12-10"
+  },
+  {
+    "id": 1953,
+    "internal_name": "item_berserkers_sabatons",
+    "english_name": "Sabatons of Mordiggian",
+    "chinese_name": "莫尔迪基安的护足",
+    "neutral_tier": -1,
+    "english_aliases": [
+      "Berserker's Sabatons",
+      "Berserkers Sabatons"
+    ],
     "chinese_aliases": []
   }
 ]

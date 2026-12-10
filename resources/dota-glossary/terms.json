@@ -27,7 +27,8 @@
     "english_name": "Aegis of Champions",
     "chinese_name": "冠军之神盾",
     "english_aliases": [
-      "Aegis of Champions"
+      "Aegis of Champions",
+      "the Aegis"
     ],
     "russian_aliases": [],
     "chinese_aliases": [
@@ -183,7 +184,8 @@
     ],
     "russian_aliases": [],
     "chinese_aliases": [
-      "冷却状态"
+      "冷却状态",
+      "冷却时间"
     ]
   },
   {
@@ -220,7 +222,8 @@
     "english_name": "courier",
     "chinese_name": "信使",
     "english_aliases": [
-      "courier"
+      "courier",
+      "couriers"
     ],
     "russian_aliases": [],
     "chinese_aliases": [
@@ -282,7 +285,8 @@
     "english_name": "demo mode",
     "chinese_name": "试玩模式",
     "english_aliases": [
-      "demo mode"
+      "demo mode",
+      "Demo Hero mode"
     ],
     "russian_aliases": [],
     "chinese_aliases": []
@@ -334,6 +338,19 @@
   },
   {
     "id": 0,
+    "internal_name": "term_dread_retribution",
+    "english_name": "Dread Retribution",
+    "chinese_name": "银影天仇",
+    "english_aliases": [
+      "Dread Retribution"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "银影天仇"
+    ]
+  },
+  {
+    "id": 0,
     "internal_name": "term_elimination_round",
     "english_name": "elimination round",
     "chinese_name": "淘汰赛",
@@ -378,7 +395,8 @@
       "Facet",
       "Facets",
       "Aspect",
-      "Aspects"
+      "Aspects",
+      "Hero Facet"
     ],
     "russian_aliases": [
       "аспект",
@@ -405,7 +423,8 @@
     "english_name": "fantasy roster",
     "chinese_name": "梦幻阵容",
     "english_aliases": [
-      "fantasy roster"
+      "fantasy roster",
+      "Fantasy rosters"
     ],
     "russian_aliases": [],
     "chinese_aliases": []
@@ -672,7 +691,20 @@
     "english_name": "Playoffs",
     "chinese_name": "淘汰赛",
     "english_aliases": [
-      "Playoffs"
+      "Playoffs",
+      "elimination matches"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_playoff",
+    "english_name": "Playoff",
+    "chinese_name": "淘汰赛",
+    "english_aliases": [
+      "Playoff",
+      "playoff"
     ],
     "russian_aliases": [],
     "chinese_aliases": []
@@ -744,7 +776,8 @@
     "english_name": "quickcast",
     "chinese_name": "快速施法",
     "english_aliases": [
-      "quickcast"
+      "quickcast",
+      "quickcast mode"
     ],
     "russian_aliases": [],
     "chinese_aliases": []
@@ -755,7 +788,8 @@
     "english_name": "RAMPAGE",
     "chinese_name": "暴走",
     "english_aliases": [
-      "RAMPAGE"
+      "RAMPAGE",
+      "rampages"
     ],
     "russian_aliases": [],
     "chinese_aliases": []
@@ -767,7 +801,8 @@
     "chinese_name": "地区预选赛",
     "english_aliases": [
       "Regional Qualifiers",
-      "qualifiers"
+      "qualifiers",
+      "Regional Qualifier"
     ],
     "russian_aliases": [],
     "chinese_aliases": [
@@ -798,6 +833,20 @@
     ],
     "russian_aliases": [],
     "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_roshan",
+    "english_name": "Roshan",
+    "chinese_name": "肉山",
+    "english_aliases": [
+      "Roshan",
+      "Rosh"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "肉山"
+    ]
   },
   {
     "id": 0,
@@ -873,7 +922,8 @@
     "english_name": "Swiss bracket",
     "chinese_name": "瑞士轮",
     "english_aliases": [
-      "Swiss bracket"
+      "Swiss bracket",
+      "Swiss stage"
     ],
     "russian_aliases": [],
     "chinese_aliases": []
@@ -912,6 +962,1420 @@
     "russian_aliases": [],
     "chinese_aliases": [
       "国际邀请赛"
+    ]
+  },
+  {
+    "id": 0,
+    "internal_name": "term_swiss_stage",
+    "english_name": "Swiss stage",
+    "chinese_name": "瑞士轮",
+    "english_aliases": [
+      "Swiss stage"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_lower_bracket_final",
+    "english_name": "lower bracket final",
+    "chinese_name": "败者组决赛",
+    "english_aliases": [
+      "lower bracket final",
+      "lower-bracket final"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_best_of_five",
+    "english_name": "best-of-five",
+    "chinese_name": "BO5",
+    "english_aliases": [
+      "best-of-five",
+      "Bo5"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_round_robin",
+    "english_name": "round robin",
+    "chinese_name": "循环赛",
+    "english_aliases": [
+      "round robin"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_series",
+    "english_name": "series",
+    "chinese_name": "系列赛",
+    "english_aliases": [
+      "series"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_region",
+    "english_name": "region",
+    "chinese_name": "赛区",
+    "english_aliases": [
+      "region"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_tournament_format",
+    "english_name": "tournament format",
+    "chinese_name": "赛制",
+    "english_aliases": [
+      "tournament format"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_opening_ceremony",
+    "english_name": "Opening Ceremony",
+    "chinese_name": "开幕式",
+    "english_aliases": [
+      "Opening Ceremony"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_grand_champions",
+    "english_name": "Grand Champions",
+    "chinese_name": "总冠军",
+    "english_aliases": [
+      "Grand Champions"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_general_admission",
+    "english_name": "General Admission",
+    "chinese_name": "普通票",
+    "english_aliases": [
+      "General Admission"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_priority_purchase_period",
+    "english_name": "priority purchase period",
+    "chinese_name": "优先购",
+    "english_aliases": [
+      "priority purchase period"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_viewing_party",
+    "english_name": "Viewing Party",
+    "chinese_name": "线下观赛",
+    "english_aliases": [
+      "Viewing Party"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_pre_show",
+    "english_name": "Pre-show",
+    "chinese_name": "赛前分析",
+    "english_aliases": [
+      "Pre-show"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_ascension_day",
+    "english_name": "Ascension Day",
+    "chinese_name": "天命之日",
+    "english_aliases": [
+      "Ascension Day"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_immortal_draft",
+    "english_name": "Immortal Draft",
+    "chinese_name": "冠绝征召",
+    "english_aliases": [
+      "Immortal Draft"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_captains_draft",
+    "english_name": "Captains Draft",
+    "chinese_name": "队长征召",
+    "english_aliases": [
+      "Captains Draft"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_midas_mode",
+    "english_name": "Midas Mode",
+    "chinese_name": "迈达斯模式",
+    "english_aliases": [
+      "Midas Mode"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_ranked",
+    "english_name": "ranked",
+    "chinese_name": "天梯",
+    "english_aliases": [
+      "ranked",
+      "ranked match"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_pub_match",
+    "english_name": "Pub Match",
+    "chinese_name": "路人比赛",
+    "english_aliases": [
+      "Pub Match",
+      "pub"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_compendium",
+    "english_name": "Compendium",
+    "chinese_name": "互动指南",
+    "english_aliases": [
+      "Compendium"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_international_compendium",
+    "english_name": "International Compendium",
+    "chinese_name": "国际邀请赛互动指南",
+    "english_aliases": [
+      "International Compendium",
+      "The International Compendium"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_reward_token",
+    "english_name": "reward token",
+    "chinese_name": "奖励代币",
+    "english_aliases": [
+      "reward token",
+      "tokens"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_pathfinder_pack",
+    "english_name": "Pathfinder Pack",
+    "chinese_name": "探险包",
+    "english_aliases": [
+      "Pathfinder Pack",
+      "Pathfinder Packs",
+      "Pathfinder"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_crimson_witness_treasure",
+    "english_name": "Crimson Witness Treasure",
+    "chinese_name": "猩红见证者珍藏",
+    "english_aliases": [
+      "Crimson Witness Treasure"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_crownfall_treasures",
+    "english_name": "Crownfall Treasures",
+    "chinese_name": "倾天之战珍藏",
+    "english_aliases": [
+      "Crownfall Treasures"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_seasonal_treasure",
+    "english_name": "Seasonal Treasure",
+    "chinese_name": "赛季珍藏",
+    "english_aliases": [
+      "Seasonal Treasure"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_heroes_hoards",
+    "english_name": "Heroes' Hoards",
+    "chinese_name": "英雄宝藏",
+    "english_aliases": [
+      "Heroes' Hoards"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_hero_atlas",
+    "english_name": "Hero Atlas",
+    "chinese_name": "英雄图鉴",
+    "english_aliases": [
+      "Hero Atlas"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_ghastly_eyrie",
+    "english_name": "Ghastly Eyrie",
+    "chinese_name": "苍白之巢",
+    "english_aliases": [
+      "Ghastly Eyrie"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_the_flightless",
+    "english_name": "The Flightless",
+    "chinese_name": "陆行族",
+    "english_aliases": [
+      "The Flightless",
+      "Flightless"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_talent_bundle",
+    "english_name": "Talent Bundle",
+    "chinese_name": "解说捆绑包",
+    "english_aliases": [
+      "Talent Bundle",
+      "talent bundles"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_community_bundle",
+    "english_name": "Community Bundle",
+    "chinese_name": "社区捆绑包",
+    "english_aliases": [
+      "Community Bundle",
+      "community broadcasts"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_cosmetic_set",
+    "english_name": "cosmetic set",
+    "chinese_name": "饰品套装",
+    "english_aliases": [
+      "cosmetic set",
+      "cosmetic sets",
+      "hero sets"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_talent_stickers",
+    "english_name": "talent stickers",
+    "chinese_name": "解说贴纸",
+    "english_aliases": [
+      "talent stickers"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_teamfight",
+    "english_name": "teamfight",
+    "chinese_name": "团战",
+    "english_aliases": [
+      "teamfight",
+      "teamfights"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_gank",
+    "english_name": "gank",
+    "chinese_name": "游走",
+    "english_aliases": [
+      "gank"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_dewarding",
+    "english_name": "dewarding",
+    "chinese_name": "反眼",
+    "english_aliases": [
+      "dewarding",
+      "deward"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_power_rune",
+    "english_name": "Power Rune",
+    "chinese_name": "强化神符",
+    "english_aliases": [
+      "Power Rune"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_safelaner",
+    "english_name": "safelaner",
+    "chinese_name": "优势路核心",
+    "english_aliases": [
+      "safelaner",
+      "safe lane carry"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_offlaner",
+    "english_name": "offlaner",
+    "chinese_name": "劣势路核心",
+    "english_aliases": [
+      "offlaner",
+      "offlane"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_midlaner",
+    "english_name": "midlaner",
+    "chinese_name": "中单",
+    "english_aliases": [
+      "midlaner",
+      "mid player"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_combo",
+    "english_name": "combo",
+    "chinese_name": "连招",
+    "english_aliases": [
+      "combo",
+      "combos"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_backpack",
+    "english_name": "backpack",
+    "chinese_name": "背包",
+    "english_aliases": [
+      "backpack"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_backswing",
+    "english_name": "backswing",
+    "chinese_name": "后摇",
+    "english_aliases": [
+      "backswing",
+      "backswing animation"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_critical_hit",
+    "english_name": "critical hit",
+    "chinese_name": "致命一击",
+    "english_aliases": [
+      "critical hit",
+      "crit"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_evasion",
+    "english_name": "evasion",
+    "chinese_name": "闪避",
+    "english_aliases": [
+      "evasion"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_cleave",
+    "english_name": "cleave",
+    "chinese_name": "分裂",
+    "english_aliases": [
+      "cleave"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_invisibility",
+    "english_name": "invisibility",
+    "chinese_name": "隐身",
+    "english_aliases": [
+      "invisibility"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_illusion",
+    "english_name": "illusion",
+    "chinese_name": "幻象",
+    "english_aliases": [
+      "illusion",
+      "illusions"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_creep",
+    "english_name": "creep",
+    "chinese_name": "小兵",
+    "english_aliases": [
+      "creep",
+      "creeps"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_neutral_creep",
+    "english_name": "neutral creep",
+    "chinese_name": "野怪",
+    "english_aliases": [
+      "neutral creep",
+      "neutrals"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_camp",
+    "english_name": "camp",
+    "chinese_name": "野怪营地",
+    "english_aliases": [
+      "camp",
+      "camps"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_channeling",
+    "english_name": "channeling",
+    "chinese_name": "持续施法",
+    "english_aliases": [
+      "channeling"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_dispel",
+    "english_name": "dispel",
+    "chinese_name": "驱散",
+    "english_aliases": [
+      "dispel",
+      "dispelled",
+      "dispellable",
+      "dispel skill"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_ethereal",
+    "english_name": "ethereal",
+    "chinese_name": "虚无",
+    "english_aliases": [
+      "ethereal",
+      "ethereal state",
+      "ethereal units"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_magic_resistance",
+    "english_name": "magic resistance",
+    "chinese_name": "魔法抗性",
+    "english_aliases": [
+      "magic resistance"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_spell_amplification",
+    "english_name": "spell amplification",
+    "chinese_name": "技能增强",
+    "english_aliases": [
+      "spell amplification",
+      "spell amp"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_damage_amplification",
+    "english_name": "damage amplification",
+    "chinese_name": "伤害加深",
+    "english_aliases": [
+      "damage amplification"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_damage_resistance",
+    "english_name": "damage resistance",
+    "chinese_name": "伤害减免",
+    "english_aliases": [
+      "damage resistance"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_heal_amplification",
+    "english_name": "heal amplification",
+    "chinese_name": "治疗增强",
+    "english_aliases": [
+      "heal amplification"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_overheal",
+    "english_name": "overheal",
+    "chinese_name": "超量治疗",
+    "english_aliases": [
+      "overheal",
+      "overheals"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_mana_cost",
+    "english_name": "mana cost",
+    "chinese_name": "魔法消耗",
+    "english_aliases": [
+      "mana cost"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_mana_regeneration",
+    "english_name": "mana regeneration",
+    "chinese_name": "魔法恢复",
+    "english_aliases": [
+      "mana regeneration",
+      "mana regen"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_health_regeneration",
+    "english_name": "health regeneration",
+    "chinese_name": "生命恢复",
+    "english_aliases": [
+      "health regeneration",
+      "health regen"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_move_speed",
+    "english_name": "move speed",
+    "chinese_name": "移动速度",
+    "english_aliases": [
+      "move speed",
+      "movement speed"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_base_armor",
+    "english_name": "base armor",
+    "chinese_name": "基础护甲",
+    "english_aliases": [
+      "base armor"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_base_attack_speed",
+    "english_name": "base attack speed",
+    "chinese_name": "基础攻击速度",
+    "english_aliases": [
+      "base attack speed"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_attack_speed_cap",
+    "english_name": "attack speed cap",
+    "chinese_name": "攻击速度上限",
+    "english_aliases": [
+      "attack speed cap"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_damage_per_second",
+    "english_name": "Damage Per Second",
+    "chinese_name": "每秒伤害",
+    "english_aliases": [
+      "Damage Per Second",
+      "DPS"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_projectile",
+    "english_name": "projectile",
+    "chinese_name": "弹道",
+    "english_aliases": [
+      "projectile",
+      "projectiles"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_hitbox",
+    "english_name": "hitbox",
+    "chinese_name": "判定体积",
+    "english_aliases": [
+      "hitbox",
+      "hitboxes"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_rune_cycle",
+    "english_name": "rune cycle",
+    "chinese_name": "神符周期",
+    "english_aliases": [
+      "rune cycle"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_shard_upgrade",
+    "english_name": "shard upgrade",
+    "chinese_name": "魔晶升级",
+    "english_aliases": [
+      "shard upgrade"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_reflected_damage",
+    "english_name": "reflected damage",
+    "chinese_name": "反弹伤害",
+    "english_aliases": [
+      "reflected damage"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_all_damage_barrier",
+    "english_name": "all-damage barrier",
+    "chinese_name": "全伤害护盾",
+    "english_aliases": [
+      "all-damage barrier"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_consumable_item",
+    "english_name": "consumable item",
+    "chinese_name": "消耗品",
+    "english_aliases": [
+      "consumable item"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_on_hit_effect",
+    "english_name": "on-hit effect",
+    "chinese_name": "击中特效",
+    "english_aliases": [
+      "on-hit effect",
+      "on hit effects"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_particle_effect",
+    "english_name": "particle effect",
+    "chinese_name": "粒子特效",
+    "english_aliases": [
+      "particle effect"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_immortal_effect",
+    "english_name": "Immortal effect",
+    "chinese_name": "不朽特效",
+    "english_aliases": [
+      "Immortal effect",
+      "Immortal effects"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_hero_ban",
+    "english_name": "Hero Ban",
+    "chinese_name": "英雄禁用",
+    "english_aliases": [
+      "Hero Ban",
+      "ban phase"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_ranked_double_down_token",
+    "english_name": "Ranked Double Down token",
+    "chinese_name": "天梯双倍积分代币",
+    "english_aliases": [
+      "Ranked Double Down token",
+      "Double Down"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_ranked_roles",
+    "english_name": "Ranked Roles",
+    "chinese_name": "天梯定位",
+    "english_aliases": [
+      "Ranked Roles",
+      "Role Queue"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_buff",
+    "english_name": "buff",
+    "chinese_name": "增益状态",
+    "english_aliases": [
+      "buff"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_win_traders",
+    "english_name": "win traders",
+    "chinese_name": "刷分",
+    "english_aliases": [
+      "win traders",
+      "win trading"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_dota_plus",
+    "english_name": "Dota Plus",
+    "chinese_name": "刀塔Plus",
+    "english_aliases": [
+      "Dota Plus"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_dota_plus_challenge",
+    "english_name": "Dota Plus challenge",
+    "chinese_name": "刀塔Plus挑战",
+    "english_aliases": [
+      "Dota Plus challenge"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_matchmaking",
+    "english_name": "Matchmaking",
+    "chinese_name": "匹配系统",
+    "english_aliases": [
+      "Matchmaking"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_maw_of_the_megalodon",
+    "english_name": "Maw of the Megalodon",
+    "chinese_name": "巨齿鲨之颚",
+    "english_aliases": [
+      "Maw of the Megalodon"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "巨齿鲨之颚"
+    ]
+  },
+  {
+    "id": 0,
+    "internal_name": "term_hero_pool",
+    "english_name": "Hero Pool",
+    "chinese_name": "英雄池",
+    "english_aliases": [
+      "Hero Pool"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_custom_games",
+    "english_name": "custom games",
+    "chinese_name": "自定义游戏",
+    "english_aliases": [
+      "custom games",
+      "custom game"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_hotkey",
+    "english_name": "hotkey",
+    "chinese_name": "快捷键",
+    "english_aliases": [
+      "hotkey"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_armory",
+    "english_name": "armory",
+    "chinese_name": "兵器库",
+    "english_aliases": [
+      "armory"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_trade_cooldown",
+    "english_name": "trade cooldown",
+    "chinese_name": "交易冷却",
+    "english_aliases": [
+      "trade cooldown"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_market_cooldown",
+    "english_name": "Market Cooldown",
+    "chinese_name": "上架冷却",
+    "english_aliases": [
+      "Market Cooldown"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_community_workshop",
+    "english_name": "Community Workshop",
+    "chinese_name": "社区创意工坊",
+    "english_aliases": [
+      "Community Workshop"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_loading_screen",
+    "english_name": "loading screen",
+    "chinese_name": "载入画面",
+    "english_aliases": [
+      "loading screen",
+      "loading screens"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_spray",
+    "english_name": "spray",
+    "chinese_name": "喷绘",
+    "english_aliases": [
+      "spray",
+      "sprays",
+      "seasonal spray"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_taunt",
+    "english_name": "taunt",
+    "chinese_name": "嘲讽动作",
+    "english_aliases": [
+      "taunt",
+      "taunts"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_voice_line",
+    "english_name": "voice line",
+    "chinese_name": "语音台词",
+    "english_aliases": [
+      "voice line"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_relic",
+    "english_name": "relic",
+    "chinese_name": "圣物",
+    "english_aliases": [
+      "relic",
+      "relics"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_sidequest",
+    "english_name": "sidequest",
+    "chinese_name": "支线任务",
+    "english_aliases": [
+      "sidequest",
+      "sidequests"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_crafting_system",
+    "english_name": "crafting system",
+    "chinese_name": "打造系统",
+    "english_aliases": [
+      "crafting system"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_trade_up",
+    "english_name": "trade up",
+    "chinese_name": "置换",
+    "english_aliases": [
+      "trade up"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_match_history",
+    "english_name": "match history",
+    "chinese_name": "比赛历史",
+    "english_aliases": [
+      "match history"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_input_lag",
+    "english_name": "input lag",
+    "chinese_name": "输入延迟",
+    "english_aliases": [
+      "input lag"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_in_game_prediction",
+    "english_name": "in-game prediction",
+    "chinese_name": "游戏内预测",
+    "english_aliases": [
+      "in-game prediction"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_seasonal_quest",
+    "english_name": "Seasonal Quest",
+    "chinese_name": "赛季任务",
+    "english_aliases": [
+      "Seasonal Quest",
+      "Seasonal Quests"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_guild_reward",
+    "english_name": "Guild Reward",
+    "chinese_name": "公会奖励",
+    "english_aliases": [
+      "Guild Reward",
+      "Guild Rewards"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_legacy_set",
+    "english_name": "legacy set",
+    "chinese_name": "经典套装",
+    "english_aliases": [
+      "legacy set",
+      "legacy sets"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_hero_cosmetics",
+    "english_name": "hero cosmetics",
+    "chinese_name": "英雄饰品",
+    "english_aliases": [
+      "hero cosmetics"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_smurf_account",
+    "english_name": "smurf account",
+    "chinese_name": "小号",
+    "english_aliases": [
+      "smurf account",
+      "smurf",
+      "smurfing",
+      "smurfs"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_main_account",
+    "english_name": "main account",
+    "chinese_name": "大号",
+    "english_aliases": [
+      "main account"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_highlights",
+    "english_name": "highlights",
+    "chinese_name": "高光时刻",
+    "english_aliases": [
+      "highlights",
+      "signature plays"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_backstory",
+    "english_name": "backstory",
+    "chinese_name": "背景故事",
+    "english_aliases": [
+      "backstory"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_between_the_lanes",
+    "english_name": "Between the Lanes",
+    "chinese_name": "刀塔漫谈",
+    "english_aliases": [
+      "Between the Lanes"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_dota_2_short_film_contest",
+    "english_name": "Dota 2 Short Film Contest",
+    "chinese_name": "Dota 2 短片大赛",
+    "english_aliases": [
+      "Dota 2 Short Film Contest"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_custom_terrain",
+    "english_name": "custom terrain",
+    "chinese_name": "自定义地图",
+    "english_aliases": [
+      "custom terrain",
+      "terrains"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_terrain_token",
+    "english_name": "Terrain Token",
+    "chinese_name": "地图兑换币",
+    "english_aliases": [
+      "Terrain Token",
+      "terrain token"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "地形兑换币"
+    ]
+  },
+  {
+    "id": 0,
+    "internal_name": "term_tyrian_regalia",
+    "english_name": "Tyrian Regalia",
+    "chinese_name": "云紫上品珍藏",
+    "english_aliases": [
+      "Tyrian Regalia",
+      "Tyrian Regalia treasure",
+      "The Tyrian Regalia"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "云紫上品"
+    ]
+  },
+  {
+    "id": 0,
+    "internal_name": "term_reefs_edge",
+    "english_name": "Reef's Edge",
+    "chinese_name": "礁石之界",
+    "english_aliases": [
+      "Reef's Edge",
+      "Reefs Edge"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_immortal_gardens",
+    "english_name": "Immortal Gardens",
+    "chinese_name": "不朽庭院",
+    "english_aliases": [
+      "Immortal Gardens"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 0,
+    "internal_name": "term_summer_scrub",
+    "english_name": "Summer Scrub",
+    "chinese_name": "夏令涤尘",
+    "english_aliases": [
+      "Summer Scrub",
+      "summer scrub"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "夏令涤尘"
     ]
   },
   {
@@ -985,6 +2449,19 @@
   },
   {
     "id": 0,
+    "internal_name": "term_trove_of_terror",
+    "english_name": "Trove of Terror",
+    "chinese_name": "惊世奇珍",
+    "english_aliases": [
+      "Trove of Terror"
+    ],
+    "russian_aliases": [],
+    "chinese_aliases": [
+      "惊世奇珍"
+    ]
+  },
+  {
+    "id": 0,
     "internal_name": "term_true_sight",
     "english_name": "true sight",
     "chinese_name": "真实视域",
@@ -1047,5 +2524,136 @@
     ],
     "russian_aliases": [],
     "chinese_aliases": []
+  },
+  {
+    "english_name": "Dark Carnival",
+    "chinese_name": "暗黑狂欢",
+    "english_aliases": [
+      "dark carnival"
+    ],
+    "chinese_aliases": [
+      "暗黑嘉年华",
+      "黑暗嘉年华"
+    ],
+    "note": "国服官网 2026-06-26 活动文章用名：暗黑狂欢"
+  },
+  {
+    "english_name": "Midnight Run",
+    "chinese_name": "午夜逃亡",
+    "english_aliases": [
+      "midnight run"
+    ],
+    "chinese_aliases": [],
+    "note": "暗黑狂欢第一幕"
+  },
+  {
+    "english_name": "Candyworks",
+    "chinese_name": "糖果车",
+    "english_aliases": [
+      "candyworks",
+      "candy works"
+    ],
+    "chinese_aliases": [
+      "糖果厂",
+      "糖果工坊"
+    ],
+    "note": "国服官网原文为「糖果车」，社区常说糖果厂/糖果工坊"
+  },
+  {
+    "english_name": "Automaton Persona",
+    "chinese_name": "机关人身心",
+    "english_aliases": [
+      "automaton persona",
+      "automaton"
+    ],
+    "chinese_aliases": [
+      "自动机身心",
+      "机关人"
+    ],
+    "note": "国服官网原文：5款机关人身心"
+  },
+  {
+    "english_name": "Midway of Madness",
+    "chinese_name": "迷乱奇境",
+    "english_aliases": [
+      "midway of madness"
+    ],
+    "chinese_aliases": [],
+    "note": "国服官网 2026-12-03 最终幕公告：全新四人合作模式「迷乱奇境」"
+  },
+  {
+    "english_name": "Cosmic Chaos",
+    "chinese_name": "混乱寰宇",
+    "english_aliases": [
+      "cosmic chaos"
+    ],
+    "chinese_aliases": [
+      "暗黑狂欢最终幕"
+    ],
+    "note": "国服官网 2026-12-03：暗黑狂欢最终幕「混乱寰宇」"
+  },
+  {
+    "english_name": "Seeing Stone",
+    "chinese_name": "窥命石",
+    "english_aliases": [
+      "seeing stone",
+      "seeing stones"
+    ],
+    "chinese_aliases": [],
+    "note": "国服官网：每天首次游玩获得窥命石，带给神谕者换取奖励"
+  },
+  {
+    "english_name": "Secret Rooms Pack II",
+    "chinese_name": "密室礼包 II",
+    "english_aliases": [
+      "secret rooms pack ii",
+      "secret rooms pack 2",
+      "secret rooms pack"
+    ],
+    "chinese_aliases": [
+      "密室包 II"
+    ],
+    "note": "国服官网：购买密室礼包 II 解锁额外节点并获地图装扮"
+  },
+  {
+    "english_name": "The Puppet King",
+    "chinese_name": "木偶王",
+    "english_aliases": [
+      "the puppet king",
+      "puppet king"
+    ],
+    "chinese_aliases": [],
+    "note": "国服官网：木偶王的杀戮狂欢，地图新区域"
+  },
+  {
+    "english_name": "Cogliacci",
+    "chinese_name": "科里奥克奇",
+    "english_aliases": [
+      "cogliacci"
+    ],
+    "chinese_aliases": [
+      "齿轮里亚奇"
+    ],
+    "note": "国服官网：百戏大王的兄弟科里奥克奇"
+  },
+  {
+    "english_name": "Dark Carnival Tower",
+    "chinese_name": "暗黑狂欢防御塔",
+    "english_aliases": [
+      "dark carnival tower",
+      "carnival tower"
+    ],
+    "chinese_aliases": [],
+    "note": "国服官网：密室礼包 II 内含暗黑狂欢防御塔"
+  },
+  {
+    "english_name": "Cosmic Chaos Baby Roshan",
+    "chinese_name": "混乱寰宇小肉山",
+    "english_aliases": [
+      "cosmic chaos baby roshan",
+      "baby roshan"
+    ],
+    "chinese_aliases": [],
+    "note": "国服官网译为混乱寰宇；Baby Roshan 社区常称小肉山"
   }
 ]

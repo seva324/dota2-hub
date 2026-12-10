@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-09T01:12:51.942Z",
+  "generated_at": "2026-12-10T01:38:06.667Z",
   "sources": {
     "heroes": [
       "https://www.dota2.com/datafeed/herolist?language=english",
@@ -18,9 +18,10 @@
     ]
   },
   "counts": {
-    "terms": 2,
-    "heroes": 127,
-    "items": 409,
-    "abilities": 734
+    "terms": 224,
+    "heroes": 128,
+    "items": 538,
+    "abilities": 741,
+    "heroKits": 1
   }
 }
