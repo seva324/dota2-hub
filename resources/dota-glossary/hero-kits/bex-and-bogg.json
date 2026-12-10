@@ -1,0 +1,714 @@
+{
+  "schema_version": 1,
+  "hero_id": 150,
+  "internal_name": "npc_dota_hero_bex",
+  "english_name": "Bex & Bogg",
+  "chinese_name": "贝格至友",
+  "aliases": {
+    "english": [
+      "Bex",
+      "Bogg",
+      "Bogg Shuggoth",
+      "Bex and Bogg"
+    ],
+    "chinese": [
+      "小贝"
+    ]
+  },
+  "generated_at": "2026-12-10T01:38:06.661Z",
+  "sources": [
+    "https://www.dota2.com/datafeed/herodata?language=english&hero_id=150",
+    "https://www.dota2.com/datafeed/herodata?language=schinese&hero_id=150"
+  ],
+  "stats": {
+    "primary_attr": 2,
+    "str_base": 20,
+    "str_gain": 2.4,
+    "agi_base": 18,
+    "agi_gain": 2.2,
+    "int_base": 26,
+    "int_gain": 3.6,
+    "damage_min": 47,
+    "damage_max": 51,
+    "armor": 2,
+    "movement_speed": 295,
+    "attack_range": 600,
+    "attack_rate": 1.7,
+    "complexity": 2,
+    "max_health": 600,
+    "max_mana": 387
+  },
+  "hype": {
+    "english": "Bex & Bogg <b>drive their enemies mad</b> with <b>grasping tentacles</b> and <b>biting blobs</b> before merging into a <b>howling murderball of rolling horror that devours</b> those enemies whole.",
+    "chinese": "小贝和波格用<b>抓握的触须</b>和<b>啃咬的肉团</b>让<b>敌人陷入疯狂</b>，然后合体变成一个<b>翻滚嚎叫的恐怖杀戮之球</b>，将敌人整个吞噬。"
+  },
+  "lore": {
+    "english": "Anyone who’s ever taken a summoning class in the Stonehall educational system can tell you: Don’t listen to the Dark Old Ones.<br><br>Demons? Imps? Succubi? Any sufficiently trained magic user can summon them safely. But under no circumstances should you ever, ever talk to a Dark Old One. Thousands of years ago, they ruled our world. They were the shadows at the edge of the forest that plucked us from the fire. Our prehistoric ancestors were finally able to exile them to the outer reaches of the cosmic dark. Ever since, all they’ve wanted is to come back. They have nothing to offer. But they will say anything, do anything, promise anything. No magic user would ever be foolish enough to summon one.<br><br>So when Bex (junior witch second class) started chatting to Bogg Shuggoth (the Unlight in the Darkness, the Hunger Behind the Stars, the Screaming Mouth at the End of Time), she was amazed that everybody’d been wrong all this time, and all the Dark Old Ones want is to be best friends!<br><br>The senior witches told Bex that, in fact, she was wrong, and stupid, and Bogg Shuggoth was tricking her, and that she should never, ever talk to a Dark Old One. But then Bogg Shuggoth said that she was right, and smart, and that he wasn’t tricking her, and that they should stay up all night talking. So Bex was getting two really good arguments. And the best way to find out who was right was to summon Bogg Shuggoth, the World Devourer, into our world.<br><br>Well, it turns out Bex was right and everyone else was wrong. All Bogg Shuggoth wanted to devour was her friendship, and he’s been devouring it ever since. Unable to accommodate her best friend’s true form in the sadly limited number of dimensions available to her boring mortal realm, Bex carries the merest suggestion of Bogg Shuggoth’s cosmic infinity in her five-dimensional cauldron. Should anyone threaten her, the Hunger Behind the Stars comes shrieking to her defense in a terrible eruption of mouths, tentacles and absolutely unqualified affection.",
+    "chinese": "任何在石堂城教育体系中上过召唤课的人都能告诉你：不要听信暗黑古神的话。<br><br>恶魔？魔童？魅魔？任何训练有素的魔法师都能安全地将它们召唤出来。但无论如何，都绝不能、绝不能与暗黑古神交谈。数千年前，他们统治着我们的世界。他们是森林边缘的阴影，将我们从篝火旁抓走。我们史前的祖先终于将他们放逐到了宇宙黑暗的最远端。从那以后，他们一心只想回来。他们没有东西可以给予。但他们会说任何话，做任何事，许下任何承诺。没有哪个魔法师会愚蠢到去召唤一个暗黑古神。<br><br>所以，小贝（初级二等女巫）开始与波格·舒格斯（黑暗中的不明之光、星辰背后的饥渴、时间尽头的嘶吼之口）聊天的时候，她惊讶地发现大家一直以来都错了，暗黑古神想要的只是挚友！<br><br>年迈的女巫们告诉小贝，其实是她错了，是她在犯傻，波格·舒格斯在欺骗她，她绝不能、绝不能与暗黑古神交谈。但波格·舒格斯却说她是对的，她很聪明，他没有欺骗她，他们应该彻夜长谈。于是小贝听到了两个相当有说服力的论点。而弄清谁对谁错的最好办法，就是把世界吞噬者波格·舒格斯召唤到我们的世界中来。<br><br>好吧，结果小贝是对的，其他人都错了。波格·舒格斯想要吞噬的只有她的友谊，而且他从那以后一直在吞噬。鉴于凡间的维度太过有限，太过无聊，容不下她挚友的真实形态，所以小贝只能把一丝暗示着波格·舒格斯的无穷宇宙本质的微弱虚影装进她的五维坩埚里。她一旦受到威胁，星辰背后的饥渴便会尖啸着前来护卫，化作无数张血盆大口、触手和绝对没有保留的深情。"
+  },
+  "abilities": [
+    {
+      "id": 1968,
+      "internal_name": "bex_cosmic_horrors",
+      "english_name": "Cosmic Horrors",
+      "chinese_name": "寰宇魔物",
+      "type": 0,
+      "type_name": "basic",
+      "is_innate": false,
+      "granted_by": "",
+      "has_shard_upgrade": true,
+      "has_scepter_upgrade": false,
+      "english_description": "Bogg Shuggoth expels a glob at the targeted area. The glob roots, deals damage, applies Madness, and spawns an uncontrollable Cosmic Horror for each affected enemy.<br><br>Cosmic Horror attacks deal magic damage and apply Madness. They have %horror_resistance_share_percent%%% of Bex's armor and magic resistance.",
+      "chinese_description": "波格·舒格斯向目标区域吐出一团粘液。粘液会对每个受影响的敌人施加缠绕、造成伤害、施加疯狂、并生成一个不可控制的寰宇魔物。<br><br>寰宇魔物的攻击造成魔法伤害并施加疯狂。它们拥有小贝%horror_resistance_share_percent%%%的护甲和魔法抗性。",
+      "english_lore": "And from the issue of its flesh come the lesser hungers, each without eye or tongue, yet knowing well the savour of that which liveth.",
+      "chinese_lore": "从其血肉的残渣中诞生了较小的饥渴，它们无目无舌，却深知生者的滋味。",
+      "cooldown": "16",
+      "mana_cost": "90/110/130/150",
+      "cast_range": "900",
+      "shard": {
+        "english": "Increases Cosmic Horror lifetime. Cosmic Horrors now split into two Lesser Cosmic Horrors on death. Lesser Cosmic Horrors have %horror_lesser_health_percent%%% health, deal %horror_lesser_health_percent%%% damage, and deal %horror_lesser_madness_on_hit% Madness on hit.",
+        "chinese": "增加寰宇魔物的持续时间。寰宇魔物死亡时会分裂成两个低阶寰宇魔物。低阶寰宇魔物拥有%horror_lesser_health_percent%%%生命值，造成%horror_lesser_health_percent%%%伤害，每次攻击造成 %horror_lesser_madness_on_hit%点疯狂值。"
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [
+        {
+          "english": "Each Cosmic Horror will prefer to attack the enemy they spawned on. When their preferred target is unavailable they will prioritize nearby heroes.",
+          "chinese": "每个寰宇魔物会优先攻击其出生位置所在的敌人。优先目标不可用时，他们会优先攻击附近的英雄。"
+        },
+        {
+          "english": "Structures are the lowest priority. Horrors deal %building_damage_multiplier%%% damage to structures.",
+          "chinese": "Structures are the lowest priority. Horrors deal %building_damage_multiplier%%% damage to structures."
+        }
+      ],
+      "values": [
+        {
+          "name": "impact_radius",
+          "heading": "RADIUS:",
+          "heading_zh": "作用范围：",
+          "values": [
+            275
+          ]
+        },
+        {
+          "name": "impact_damage",
+          "heading": "IMPACT DAMAGE:",
+          "heading_zh": "冲击伤害：",
+          "values": [
+            50,
+            75,
+            100,
+            125
+          ]
+        },
+        {
+          "name": "impact_madness",
+          "heading": "IMPACT MADNESS:",
+          "heading_zh": "击中疯狂值：",
+          "values": [
+            8
+          ]
+        },
+        {
+          "name": "root_duration",
+          "heading": "ROOT DURATION:",
+          "heading_zh": "缠绕持续时间：",
+          "values": [
+            1,
+            1.5,
+            2,
+            2.5
+          ]
+        },
+        {
+          "name": "horror_lifetime",
+          "heading": "HORROR LIFETIME:",
+          "heading_zh": "魔物持续时间：",
+          "values": [
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1970,
+      "internal_name": "bex_eldritch_grasp",
+      "english_name": "Eldritch Grasp",
+      "chinese_name": "邪异之握",
+      "type": 0,
+      "type_name": "basic",
+      "is_innate": false,
+      "granted_by": "",
+      "has_shard_upgrade": false,
+      "has_scepter_upgrade": false,
+      "english_description": "Bex manifests tentacles around an allied unit or building, grabbing all nearby enemies. The tentacles reveal and slow enemies while dealing damage and applying Madness over time. Tentacles can be snapped by moving more than %latch_range% units away.<br><br>After a delay, the tentacles pull grabbed units to the ally, dealing damage and applying Madness on impact.",
+      "chinese_description": "小贝在一个友方单位或建筑周围召唤出触须，抓住附近所有敌人。触须会使敌人显形并造成减速，同时持续造成伤害并施加疯狂值。移动超过%latch_range%距离后可以挣脱触手。<br><br>经过一定延迟后，触须会把抓住的单位拉向该友军，撞击时造成伤害并施加疯狂值。",
+      "english_lore": "Neither shall distance preserve thee, for the condemned were delivered unto the mouths by roots that sprang not from the earth.",
+      "chinese_lore": "距离亦无法庇护汝等，因为万劫不复之人，已被并非生于大地的根须送入巨口之中。",
+      "cooldown": "26/22/18/14",
+      "mana_cost": "80/90/100/110",
+      "cast_range": "700",
+      "shard": {
+        "english": "",
+        "chinese": ""
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [],
+      "values": [
+        {
+          "name": "duration",
+          "heading": "PULL DELAY:",
+          "heading_zh": "拉拽延迟：",
+          "values": [
+            3
+          ]
+        },
+        {
+          "name": "tentacle_range",
+          "heading": "RADIUS:",
+          "heading_zh": "作用范围：",
+          "values": [
+            425,
+            475,
+            525,
+            575
+          ]
+        },
+        {
+          "name": "damage_per_second",
+          "heading": "DAMAGE PER SECOND:",
+          "heading_zh": "每秒伤害：",
+          "values": [
+            10,
+            15,
+            20,
+            25
+          ]
+        },
+        {
+          "name": "madness_per_second",
+          "heading": "MADNESS PER SECOND:",
+          "heading_zh": "每秒疯狂值：",
+          "values": [
+            4
+          ]
+        },
+        {
+          "name": "pull_damage",
+          "heading": "DAMAGE ON PULL:",
+          "heading_zh": "拉拽伤害：",
+          "values": [
+            60,
+            90,
+            120,
+            150
+          ]
+        },
+        {
+          "name": "pull_madness",
+          "heading": "MADNESS ON PULL:",
+          "heading_zh": "拉拽疯狂值：",
+          "values": [
+            14
+          ]
+        },
+        {
+          "name": "slow_pct",
+          "heading": "SLOW:",
+          "heading_zh": "移动速度减缓：",
+          "values": [
+            25,
+            30,
+            35,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1964,
+      "internal_name": "bex_shriek",
+      "english_name": "Shriek of Shuggoth",
+      "chinese_name": "舒格斯尖啸",
+      "type": 0,
+      "type_name": "basic",
+      "is_innate": false,
+      "granted_by": "",
+      "has_shard_upgrade": false,
+      "has_scepter_upgrade": false,
+      "english_description": "CHANNELED - Bogg Shuggoth screams in a cone, dealing damage and applying Madness. While channeling, Bex is disarmed but can turn slowly.<br><br>During The Howling Mass this ability becomes No Target and Bex & Bogg shriek in an area around them.",
+      "chinese_description": "持续施法 - 波格·舒格斯向锥形区域尖啸，造成伤害并施加疯狂值。持续施法期间，小贝会被缴械，但可以缓慢转身。<br><br>在神嚎之沌期间，该技能变为无目标技能，贝格至友会在自身周围区域内尖啸。",
+      "english_lore": "And to hear its voice, first uttered before the founding of the world, that which hath form forgets its form, that which is ceases to be.",
+      "chinese_lore": "而聆听它的声音——在世界奠基之前便已发出的声音——凡有形者将忘却其形，凡存在者将不复存在。",
+      "cooldown": "21/18/15/12",
+      "mana_cost": "100/110/120/130",
+      "cast_range": "1100",
+      "shard": {
+        "english": "",
+        "chinese": ""
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [],
+      "values": [
+        {
+          "name": "damage_per_second_tooltip",
+          "heading": "DAMAGE PER SECOND:",
+          "heading_zh": "每秒造成伤害：",
+          "values": [
+            50,
+            100,
+            150,
+            200
+          ]
+        },
+        {
+          "name": "madness_per_second_tooltip",
+          "heading": "MADNESS PER SECOND:",
+          "heading_zh": "每秒疯狂值：",
+          "values": [
+            20
+          ]
+        },
+        {
+          "name": "radial_blast_radius",
+          "heading": "HOWLING MASS RADIUS:",
+          "heading_zh": "神嚎之沌作用范围：",
+          "values": [
+            550
+          ]
+        },
+        {
+          "name": "AbilityDuration",
+          "heading": "CHANNEL DURATION:",
+          "heading_zh": "持续施法时间：",
+          "values": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1972,
+      "internal_name": "bex_tendril",
+      "english_name": "Tendril from Beyond",
+      "chinese_name": "彼端触须",
+      "type": 0,
+      "type_name": "basic",
+      "is_innate": false,
+      "granted_by": "aghanims_scepter",
+      "has_shard_upgrade": false,
+      "has_scepter_upgrade": false,
+      "english_description": "Bex calls upon the powers of the Dark Old Ones to summon a massive uncontrollable tentacle. The tentacle slams down in a line, dealing damage, applying Madness, and briefly slowing enemies.",
+      "chinese_description": "小贝召唤暗黑古神的力量，召唤一条无法控制的巨大触手。触手会沿直线猛击，造成伤害，施加疯狂值，并短暂减速敌人。",
+      "english_lore": "Know that the greater part of Him abideth beyond the veil, and woe unto the realms should but a single finger pass through.",
+      "chinese_lore": "须知，祂的大半存在仍栖于帷幕之后，倘若有一根手指穿透而过，诸界必将遭劫。",
+      "cooldown": "60",
+      "mana_cost": "250",
+      "cast_range": "900",
+      "shard": {
+        "english": "",
+        "chinese": ""
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [
+        {
+          "english": "The Tendril will attack the target in range with the highest Madness.",
+          "chinese": "触手会攻击范围内疯狂值最高的目标。"
+        },
+        {
+          "english": "Creeps and illusions deal 25% damage to the Tendril. It can be enchanted with Eldritch Grasp.",
+          "chinese": "非英雄单位和幻象对触手造成25%伤害。可以对其施放邪异之握。"
+        },
+        {
+          "english": "The Tendril has fragile pips: melee heroes and Roshan remove 2 pips per attack.",
+          "chinese": "触手拥有脆弱分格生命：近战英雄和肉山每次攻击移除2格。"
+        }
+      ],
+      "values": [
+        {
+          "name": "hits_to_destroy_tooltip",
+          "heading": "PIP HEALTH:",
+          "heading_zh": "生命格数：",
+          "values": [
+            15
+          ]
+        },
+        {
+          "name": "attack_rate_tooltip",
+          "heading": "ATTACK RATE:",
+          "heading_zh": "攻击频率：",
+          "values": [
+            1.5
+          ]
+        },
+        {
+          "name": "damage",
+          "heading": "DAMAGE:",
+          "heading_zh": "伤害：",
+          "values": [
+            350
+          ]
+        },
+        {
+          "name": "attack_range",
+          "heading": "ATTACK RANGE:",
+          "heading_zh": "攻击距离：",
+          "values": [
+            800
+          ]
+        },
+        {
+          "name": "madness_on_hit",
+          "heading": "MADNESS:",
+          "heading_zh": "疯狂值：",
+          "values": [
+            15
+          ]
+        },
+        {
+          "name": "slow_duration",
+          "heading": "SLOW DURATION:",
+          "heading_zh": "减速持续时间：",
+          "values": [
+            0.25
+          ]
+        },
+        {
+          "name": "slow_pct",
+          "heading": "SLOW:",
+          "heading_zh": "减速：",
+          "values": [
+            -100
+          ]
+        },
+        {
+          "name": "AbilityDuration",
+          "heading": "DURATION:",
+          "heading_zh": "持续时间：",
+          "values": [
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1966,
+      "internal_name": "bex_howling_mass",
+      "english_name": "The Howling Mass",
+      "chinese_name": "神嚎之沌",
+      "type": 1,
+      "type_name": "ultimate",
+      "is_innate": false,
+      "granted_by": "",
+      "has_shard_upgrade": true,
+      "has_scepter_upgrade": false,
+      "english_description": "Bex & Bogg Shuggoth merge into a rolling horror, gaining an all-damage barrier, free pathing, and %slow_resistance%%% slow resistance.<br><br>They chew on nearby enemies, dealing damage and applying Madness over time.<br><br>Bex's abilities can be cast during The Howling Mass, and additionally The Howling Mass can activate <b>Engorge</b> to consume nearby enemies.",
+      "chinese_description": "小贝和波格·舒格斯融合成一个滚动的魔物，获得<font color='#b97812'>全伤害护盾</font>，移动无视地形，还有%slow_resistance%%%<font color='#9ec8e3'>减速抗性</font>。<br><br>魔物会啃咬附近敌人，持续造成伤害并施加疯狂值。<br><br>小贝的技能在神嚎之沌期间可以施放，并且神嚎之沌可以额外使用<b>鲸吞</b>技能，吞灭附近敌人。",
+      "english_lore": "And it shall wax as a moon of corrupted flesh, taking the earth in its one thousand mouths, and the world shall pass beneath it and be no more.",
+      "chinese_lore": "它将如腐化血肉之月般膨胀，以千口吞噬大地，世界将在其下逝去，不复存在。",
+      "cooldown": "110/100/90",
+      "mana_cost": "200/275/350",
+      "cast_range": "",
+      "shard": {
+        "english": "Bex & Bogg Shuggoth release a Cosmic Horror for every %horror_release_threshold% barrier they lose during The Howling Mass.",
+        "chinese": "小贝和波格·舒格斯在神嚎之沌期间每失去%horror_release_threshold%点<font color='#b97812'>护盾</font>就会释放一只寰宇魔物。"
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [],
+      "values": [
+        {
+          "name": "duration",
+          "heading": "DURATION:",
+          "heading_zh": "持续时间：",
+          "values": [
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "name": "shield_base",
+          "heading": "BARRIER:",
+          "heading_zh": "护盾：",
+          "values": [
+            600,
+            1200,
+            1800
+          ]
+        },
+        {
+          "name": "damage_per_second",
+          "heading": "DAMAGE PER SECOND:",
+          "heading_zh": "每秒伤害：",
+          "values": [
+            100,
+            140,
+            180
+          ]
+        },
+        {
+          "name": "damage_radius",
+          "heading": "DAMAGE RADIUS:",
+          "heading_zh": "伤害范围：",
+          "values": [
+            250
+          ]
+        },
+        {
+          "name": "madness_per_second",
+          "heading": "MADNESS PER SECOND:",
+          "heading_zh": "每秒疯狂值：",
+          "values": [
+            18,
+            20,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1967,
+      "internal_name": "bex_engorge",
+      "english_name": "Engorge",
+      "chinese_name": "鲸吞",
+      "type": 1,
+      "type_name": "ultimate",
+      "is_innate": false,
+      "granted_by": "",
+      "has_shard_upgrade": false,
+      "has_scepter_upgrade": false,
+      "english_description": "Bex & Bogg engorge themselves by consuming all nearby enemy units. Enemies are disabled and invulnerable.<br><br>After being partially digested, swallowed units are disgorged in a cone in the direction The Howling Mass is moving. Ejection inflicts damage and Madness.",
+      "chinese_description": "贝格至友吞掉附近所有敌方单位。吞下的敌人处于被控制且无敌的状态。<br><br>被消化一部分后，吞下的单位会朝着神嚎之沌移动的方向以锥形范围被吐出。吐出时造成伤害并施加疯狂值。",
+      "english_lore": "Gather not in multitude before the wandering hunger, for thousands shall suffice it no more than one.",
+      "chinese_lore": "莫在游荡的饥饿前成群结队，只因千人也不过与一人无异，难填其口。",
+      "cooldown": "30",
+      "mana_cost": "100",
+      "cast_range": "",
+      "shard": {
+        "english": "",
+        "chinese": ""
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [
+        {
+          "english": "If Bex & Bogg move more than 425 units in 0.05 seconds the victims will be ejected early.",
+          "chinese": "如果贝格至友在0.05秒内移动超过425距离，受害者会被提前吐出。"
+        }
+      ],
+      "values": [
+        {
+          "name": "radius",
+          "heading": "RADIUS:",
+          "heading_zh": "范围：",
+          "values": [
+            350
+          ]
+        },
+        {
+          "name": "engorge_duration",
+          "heading": "DURATION:",
+          "heading_zh": "持续时间：",
+          "values": [
+            2
+          ]
+        },
+        {
+          "name": "engorge_damage",
+          "heading": "DAMAGE:",
+          "heading_zh": "伤害：",
+          "values": [
+            150,
+            225,
+            300
+          ]
+        },
+        {
+          "name": "engorge_madness",
+          "heading": "MADNESS:",
+          "heading_zh": "疯狂值：",
+          "values": [
+            25
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1971,
+      "internal_name": "bex_madness",
+      "english_name": "Mouth of Madness",
+      "chinese_name": "疯狂之渊",
+      "type": 0,
+      "type_name": "basic",
+      "is_innate": true,
+      "granted_by": "",
+      "has_shard_upgrade": false,
+      "has_scepter_upgrade": false,
+      "english_description": "Bex and Bogg Shuggoth's attacks and abilities apply Madness to enemy heroes. Heroes that reach %max_madness% Madness are driven Mad.<br><br>Mad heroes gain attack range, attack speed, and movement speed, and automatically attack the nearest allied hero, or themselves if no ally is nearby.<br><br>Forced attacks deal %attack_damage_pct%%% damage plus bonus magic damage, and also apply Madness.",
+      "chinese_description": "小贝和波格·舒格斯的攻击和技能会对敌方英雄施加疯狂值。达到%max_madness%点疯狂值的英雄会开始发狂。<br><br>发狂的英雄获得攻击距离、攻击速度和移动速度，并且自动攻击附近的友方英雄，附近没有友军时攻击自己。<br><br>强制攻击造成%attack_damage_pct%%%伤害，加上额外魔法伤害，并同样施加疯狂值。",
+      "english_lore": "",
+      "chinese_lore": "",
+      "cooldown": "",
+      "mana_cost": "",
+      "cast_range": "",
+      "shard": {
+        "english": "",
+        "chinese": ""
+      },
+      "scepter": {
+        "english": "",
+        "chinese": ""
+      },
+      "notes": [
+        {
+          "english": "Accumulated Madness and fully Mad state can be removed by strong dispels.",
+          "chinese": "累积的疯狂值和完全的发狂状态可以被强驱散效果移除。"
+        },
+        {
+          "english": "Madness duration is extended while Engorged.",
+          "chinese": "被鲸吞时疯狂值的持续时间会延长。"
+        },
+        {
+          "english": "Mad melee heroes will attack with a ranged attack.",
+          "chinese": "发狂的近战英雄会使用远程攻击。"
+        },
+        {
+          "english": "Bex & Bogg cannot be affected by Madness.",
+          "chinese": "Bex & Bogg cannot be affected by Madness."
+        }
+      ],
+      "values": [
+        {
+          "name": "debuff_duration",
+          "heading": "DURATION:",
+          "heading_zh": "持续时间：",
+          "values": [
+            2.5
+          ]
+        },
+        {
+          "name": "madness_on_hit",
+          "heading": "BEX ATTACK MADNESS:",
+          "heading_zh": "小贝攻击疯狂值：",
+          "values": [
+            5
+          ]
+        },
+        {
+          "name": "victim_madness_on_hit",
+          "heading": "MAD UNIT ATTACK MADNESS:",
+          "heading_zh": "发狂单位攻击疯狂值：",
+          "values": [
+            10
+          ]
+        },
+        {
+          "name": "attack_speed",
+          "heading": "ATTACK SPEED:",
+          "heading_zh": "攻击速度：",
+          "values": [
+            150
+          ]
+        },
+        {
+          "name": "attack_range_bonus",
+          "heading": "BONUS ATTACK RANGE:",
+          "heading_zh": "BONUS ATTACK RANGE:",
+          "values": [
+            150
+          ]
+        },
+        {
+          "name": "attack_range_min",
+          "heading": "MINIMUM ATTACK RANGE:",
+          "heading_zh": "最小攻击距离：",
+          "values": [
+            600
+          ]
+        },
+        {
+          "name": "bonus_magic_damage",
+          "heading": "BONUS MAGIC DAMAGE:",
+          "heading_zh": "额外魔法伤害：",
+          "values": [
+            20
+          ]
+        },
+        {
+          "name": "movement_speed_pct",
+          "heading": "BONUS MOVEMENT SPEED:",
+          "heading_zh": "BONUS MOVEMENT SPEED:",
+          "values": [
+            35
+          ]
+        }
+      ]
+    }
+  ],
+  "talents": [
+    {
+      "internal_name": "special_bonus_unique_bex_cosmic_horrors_cooldown",
+      "english_name": "-{s:bonus_AbilityCooldown}s Cosmic Horrors Cooldown",
+      "chinese_name": "-{s:bonus_AbilityCooldown}秒 寰宇魔物冷却",
+      "level": 10
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_eldritch_grasp_radius",
+      "english_name": "+{s:bonus_tentacle_range} Eldritch Grasp Radius",
+      "chinese_name": "+{s:bonus_tentacle_range} 邪异之握范围",
+      "level": 10
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_cosmic_horrors_health",
+      "english_name": "+{s:bonus_horror_health} Cosmic Horror Health",
+      "chinese_name": "+{s:bonus_horror_health} 寰宇魔物生命",
+      "level": 15
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_howling_mass_cooldown",
+      "english_name": "-{s:bonus_AbilityCooldown}s The Howling Mass Cooldown",
+      "chinese_name": "-{s:bonus_AbilityCooldown}秒 神嚎之沌冷却",
+      "level": 15
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_madness_magic_resist_debuff_per_stack",
+      "english_name": "-{s:bonus_magic_resist_debuff_per_stack}% Magic Resist per Madness stack",
+      "chinese_name": "每点疯狂值-{s:bonus_magic_resist_debuff_per_stack}% 魔法抗性",
+      "level": 20
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_engorge_shield_per_hero",
+      "english_name": "Engorge adds {s:bonus_shield_per_hero} Howling Mass barrier per hero",
+      "chinese_name": "鲸吞一名英雄增加{s:bonus_shield_per_hero} 神嚎之沌护盾",
+      "level": 20
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_horror_haste",
+      "english_name": "+{s:bonus_horror_speed} Cosmic Horror Movespeed / +{s:bonus_horror_attack_speed} Attack Speed",
+      "chinese_name": "+{s:bonus_horror_speed}/{s:bonus_horror_attack_speed} 寰宇魔物移速/攻速",
+      "level": 25
+    },
+    {
+      "internal_name": "special_bonus_unique_bex_madness_debuff_duration",
+      "english_name": "+{s:bonus_debuff_duration}s Madness Duration",
+      "chinese_name": "+{s:bonus_debuff_duration}秒 疯狂值持续时间",
+      "level": 25
+    }
+  ]
+}

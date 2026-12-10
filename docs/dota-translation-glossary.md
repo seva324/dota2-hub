@@ -5,22 +5,24 @@
 ## 推荐维护策略
 
 - **主数据源**：`resources/dota-glossary/*.json`（脚本可直接读取，适合喂给 LLM 或做后处理）
+- **英雄技能详情**：`resources/dota-glossary/hero-kits/*.json`（技能描述、升级与天赋，来自官方 datafeed）
 - **人工查阅视图**：本 Markdown 文档（由脚本生成，方便肉眼检查）
-- **更新命令**：`node scripts/sync-dota-translation-glossary.mjs`
+- **更新命令**：`node scripts/sync-dota-translation-glossary.mjs`（全量）/ `node scripts/glossary-upsert-hero.mjs --hero <id>`（单个英雄）
 
 ## 数据来源
 
 - 官方名称：Dota 2 官方 datafeed（heroes / items / abilities，英文 + 简体中文）
+- 英雄技能与天赋：Dota 2 官方 datafeed（herodata，英文 + 简体中文）
 - 英文英雄简称：Liquipedia《List of Abbreviations》
 - 中文别名与社区优先叫法：仓库内人工维护的 `resources/dota-glossary/manual-aliases.mjs`
 
-## 通用术语（86）
+## 通用术语（224）
 
 | 中文正式名 | 英文正式名 | 英文别名/旧称 | 中文别名 | 内部名 |
 | --- | --- | --- | --- | --- |
 | 技能征召 | Ability Draft | Ability Draft |  | term_ability_draft |
 | 肉山盾 | Aegis | Aegis |  | term_aegis |
-| 冠军之神盾 | Aegis of Champions | Aegis of Champions | 冠军之神盾 | term_aegis_of_champions |
+| 冠军之神盾 | Aegis of Champions | Aegis of Champions / the Aegis | 冠军之神盾 | term_aegis_of_champions |
 | 至宝 | Arcana | Arcana / Arcanas |  | term_arcana |
 | 作用范围 | Area of Effect | Area of Effect |  | term_area_of_effect |
 | 行为分 | behavior score | behavior score | 行为分 | term_behavior_score |
@@ -33,25 +35,26 @@
 | 聊天轮盘 | Chat Wheels | Chat Wheels |  | term_chat_wheels |
 | 典藏宝瓶 | Collector's Cache | Collector's Cache |  | term_collector_s_cache |
 | 战斗日志 | Combat Log | Combat Log | 战斗日志 | term_combat_log |
-| 冷却状态 | cooldown | cooldown | 冷却状态 | term_cooldown |
+| 冷却状态 | cooldown | cooldown | 冷却状态 / 冷却时间 | term_cooldown |
 | 冷却时间减少 | cooldown reduction | cooldown reduction | 冷却时间减少 | term_cooldown_reduction |
 | 饰品 | cosmetic items | cosmetic items / cosmetics / cosmetic | 饰品 | term_cosmetic_items |
-| 信使 | courier | courier | 信使 | term_courier |
+| 信使 | courier | courier / couriers | 信使 | term_courier |
 | 猩红见证者 | Crimson Witness | Crimson Witness |  | term_crimson_witness |
 | 倾天之战 | Crownfall | Crownfall |  | term_crownfall |
 | 商店金币 | Crownfall Coins | Crownfall Coins | 商店金币 | term_crownfall_coins |
 | 减益免疫 | debuff immunity | debuff immunity / debuff immune | 减益免疫 | term_debuff_immunity |
-| 试玩模式 | demo mode | demo mode |  | term_demo_mode |
+| 试玩模式 | demo mode | demo mode / Demo Hero mode |  | term_demo_mode |
 | 直接邀请 | Direct Invites | Direct Invites / direct invitation |  | term_direct_invites |
 | Dota客户端 | Dota client | Dota client |  | term_dota_client |
 | 刀塔实验室 | Dota Labs | Dota Labs |  | term_dota_labs |
 | 双败淘汰赛 | double elimination bracket | double elimination bracket |  | term_double_elimination_bracket |
+| 银影天仇 | Dread Retribution | Dread Retribution | 银影天仇 | term_dread_retribution |
 | 淘汰赛 | elimination round | elimination round |  | term_elimination_round |
 | 聊天表情 | emoticons | emoticons | 聊天表情 | term_emoticons |
 | 远征包 | Expedition Pack | Expedition Pack | 远征包 | term_expedition_pack |
-| 命石 | Facet | Facet / Facets / Aspect / Aspects |  | term_facet |
+| 命石 | Facet | Facet / Facets / Aspect / Aspects / Hero Facet |  | term_facet |
 | 梦幻挑战 | fantasy | fantasy | 梦幻挑战 | term_fantasy |
-| 梦幻阵容 | fantasy roster | fantasy roster |  | term_fantasy_roster |
+| 梦幻阵容 | fantasy roster | fantasy roster / Fantasy rosters |  | term_fantasy_roster |
 | 第一滴血 | First Blood | First Blood |  | term_first_blood |
 | 战争迷雾 | Fog of War | Fog of War | 战争迷雾 | term_fog_of_war |
 | 迎霜节 | Frostivus | Frostivus |  | term_frostivus |
@@ -73,39 +76,176 @@
 | 世界地图 | overworld map | overworld map |  | term_overworld_map |
 | 改动日志 | patch notes | patch notes | 改动日志 | term_patch_notes |
 | 身心 | Personas | Personas | 身心 | term_personas |
-| 淘汰赛 | Playoffs | Playoffs |  | term_playoffs |
+| 淘汰赛 | Playoffs | Playoffs / elimination matches |  | term_playoffs |
+| 淘汰赛 | Playoff | Playoff / playoff |  | term_playoff |
 | 赛事预测 | Predictions | Predictions | 赛事预测 | term_predictions |
 | 总奖金 | prize pool | prize pool | 总奖金 | term_prize_pool |
 | 职业Dota | pro Dota | pro Dota |  | term_pro_dota |
 | 匹配 | queue | queue |  | term_queue |
 | 快速购买 | Quick Buy | Quick Buy | 快速购买 | term_quick_buy |
-| 快速施法 | quickcast | quickcast |  | term_quickcast |
-| 暴走 | RAMPAGE | RAMPAGE |  | term_rampage |
-| 地区预选赛 | Regional Qualifiers | Regional Qualifiers / qualifiers | 预选赛 | term_regional_qualifiers |
+| 快速施法 | quickcast | quickcast / quickcast mode |  | term_quickcast |
+| 暴走 | RAMPAGE | RAMPAGE / rampages |  | term_rampage |
+| 地区预选赛 | Regional Qualifiers | Regional Qualifiers / qualifiers / Regional Qualifier | 预选赛 | term_regional_qualifiers |
 | RFP（提案征询） | RFP (Request For Proposal) | RFP (Request For Proposal) / RFP | 提案征询 | term_rfp_request_for_proposal |
 | 国际邀请赛之路：淘汰赛 | Road to the International: Playoffs | Road to the International: Playoffs |  | term_road_to_the_international_playoffs |
+| 肉山 | Roshan | Roshan / Rosh | 肉山 | term_roshan |
 | 神秘商店 | Secret Shop | Secret Shop |  | term_secret_shop |
 | 储藏处 | stash | stash |  | term_stash |
 | 状态抗性 | status resistance | status resistance |  | term_status_resistance |
 | Steam创意工坊 | Steam Workshop | Steam Workshop |  | term_steam_workshop |
 | 贴纸胶囊 | sticker capsules | sticker capsules |  | term_sticker_capsules |
 | 应援捆绑包 | supporter bundles | supporter bundles | 应援捆绑包 | term_supporter_bundles |
-| 瑞士轮 | Swiss bracket | Swiss bracket |  | term_swiss_bracket |
+| 瑞士轮 | Swiss bracket | Swiss bracket / Swiss stage |  | term_swiss_bracket |
 | 天赋 | talent | talent |  | term_talent |
 | 团灭 | team wipe | team wipe |  | term_team_wipe |
 | 国际邀请赛 | The International | The International / TI | 国际邀请赛 | term_the_international |
+| 瑞士轮 | Swiss stage | Swiss stage |  | term_swiss_stage |
+| 败者组决赛 | lower bracket final | lower bracket final / lower-bracket final |  | term_lower_bracket_final |
+| BO5 | best-of-five | best-of-five / Bo5 |  | term_best_of_five |
+| 循环赛 | round robin | round robin |  | term_round_robin |
+| 系列赛 | series | series |  | term_series |
+| 赛区 | region | region |  | term_region |
+| 赛制 | tournament format | tournament format |  | term_tournament_format |
+| 开幕式 | Opening Ceremony | Opening Ceremony |  | term_opening_ceremony |
+| 总冠军 | Grand Champions | Grand Champions |  | term_grand_champions |
+| 普通票 | General Admission | General Admission |  | term_general_admission |
+| 优先购 | priority purchase period | priority purchase period |  | term_priority_purchase_period |
+| 线下观赛 | Viewing Party | Viewing Party |  | term_viewing_party |
+| 赛前分析 | Pre-show | Pre-show |  | term_pre_show |
+| 天命之日 | Ascension Day | Ascension Day |  | term_ascension_day |
+| 冠绝征召 | Immortal Draft | Immortal Draft |  | term_immortal_draft |
+| 队长征召 | Captains Draft | Captains Draft |  | term_captains_draft |
+| 迈达斯模式 | Midas Mode | Midas Mode |  | term_midas_mode |
+| 天梯 | ranked | ranked / ranked match |  | term_ranked |
+| 路人比赛 | Pub Match | Pub Match / pub |  | term_pub_match |
+| 互动指南 | Compendium | Compendium |  | term_compendium |
+| 国际邀请赛互动指南 | International Compendium | International Compendium / The International Compendium |  | term_international_compendium |
+| 奖励代币 | reward token | reward token / tokens |  | term_reward_token |
+| 探险包 | Pathfinder Pack | Pathfinder Pack / Pathfinder Packs / Pathfinder |  | term_pathfinder_pack |
+| 猩红见证者珍藏 | Crimson Witness Treasure | Crimson Witness Treasure |  | term_crimson_witness_treasure |
+| 倾天之战珍藏 | Crownfall Treasures | Crownfall Treasures |  | term_crownfall_treasures |
+| 赛季珍藏 | Seasonal Treasure | Seasonal Treasure |  | term_seasonal_treasure |
+| 英雄宝藏 | Heroes' Hoards | Heroes' Hoards |  | term_heroes_hoards |
+| 英雄图鉴 | Hero Atlas | Hero Atlas |  | term_hero_atlas |
+| 苍白之巢 | Ghastly Eyrie | Ghastly Eyrie |  | term_ghastly_eyrie |
+| 陆行族 | The Flightless | The Flightless / Flightless |  | term_the_flightless |
+| 解说捆绑包 | Talent Bundle | Talent Bundle / talent bundles |  | term_talent_bundle |
+| 社区捆绑包 | Community Bundle | Community Bundle / community broadcasts |  | term_community_bundle |
+| 饰品套装 | cosmetic set | cosmetic set / cosmetic sets / hero sets |  | term_cosmetic_set |
+| 解说贴纸 | talent stickers | talent stickers |  | term_talent_stickers |
+| 团战 | teamfight | teamfight / teamfights |  | term_teamfight |
+| 游走 | gank | gank |  | term_gank |
+| 反眼 | dewarding | dewarding / deward |  | term_dewarding |
+| 强化神符 | Power Rune | Power Rune |  | term_power_rune |
+| 优势路核心 | safelaner | safelaner / safe lane carry |  | term_safelaner |
+| 劣势路核心 | offlaner | offlaner / offlane |  | term_offlaner |
+| 中单 | midlaner | midlaner / mid player |  | term_midlaner |
+| 连招 | combo | combo / combos |  | term_combo |
+| 背包 | backpack | backpack |  | term_backpack |
+| 后摇 | backswing | backswing / backswing animation |  | term_backswing |
+| 致命一击 | critical hit | critical hit / crit |  | term_critical_hit |
+| 闪避 | evasion | evasion |  | term_evasion |
+| 分裂 | cleave | cleave |  | term_cleave |
+| 隐身 | invisibility | invisibility |  | term_invisibility |
+| 幻象 | illusion | illusion / illusions |  | term_illusion |
+| 小兵 | creep | creep / creeps |  | term_creep |
+| 野怪 | neutral creep | neutral creep / neutrals |  | term_neutral_creep |
+| 野怪营地 | camp | camp / camps |  | term_camp |
+| 持续施法 | channeling | channeling |  | term_channeling |
+| 驱散 | dispel | dispel / dispelled / dispellable / dispel skill |  | term_dispel |
+| 虚无 | ethereal | ethereal / ethereal state / ethereal units |  | term_ethereal |
+| 魔法抗性 | magic resistance | magic resistance |  | term_magic_resistance |
+| 技能增强 | spell amplification | spell amplification / spell amp |  | term_spell_amplification |
+| 伤害加深 | damage amplification | damage amplification |  | term_damage_amplification |
+| 伤害减免 | damage resistance | damage resistance |  | term_damage_resistance |
+| 治疗增强 | heal amplification | heal amplification |  | term_heal_amplification |
+| 超量治疗 | overheal | overheal / overheals |  | term_overheal |
+| 魔法消耗 | mana cost | mana cost |  | term_mana_cost |
+| 魔法恢复 | mana regeneration | mana regeneration / mana regen |  | term_mana_regeneration |
+| 生命恢复 | health regeneration | health regeneration / health regen |  | term_health_regeneration |
+| 移动速度 | move speed | move speed / movement speed |  | term_move_speed |
+| 基础护甲 | base armor | base armor |  | term_base_armor |
+| 基础攻击速度 | base attack speed | base attack speed |  | term_base_attack_speed |
+| 攻击速度上限 | attack speed cap | attack speed cap |  | term_attack_speed_cap |
+| 每秒伤害 | Damage Per Second | Damage Per Second / DPS |  | term_damage_per_second |
+| 弹道 | projectile | projectile / projectiles |  | term_projectile |
+| 判定体积 | hitbox | hitbox / hitboxes |  | term_hitbox |
+| 神符周期 | rune cycle | rune cycle |  | term_rune_cycle |
+| 魔晶升级 | shard upgrade | shard upgrade |  | term_shard_upgrade |
+| 反弹伤害 | reflected damage | reflected damage |  | term_reflected_damage |
+| 全伤害护盾 | all-damage barrier | all-damage barrier |  | term_all_damage_barrier |
+| 消耗品 | consumable item | consumable item |  | term_consumable_item |
+| 击中特效 | on-hit effect | on-hit effect / on hit effects |  | term_on_hit_effect |
+| 粒子特效 | particle effect | particle effect |  | term_particle_effect |
+| 不朽特效 | Immortal effect | Immortal effect / Immortal effects |  | term_immortal_effect |
+| 英雄禁用 | Hero Ban | Hero Ban / ban phase |  | term_hero_ban |
+| 天梯双倍积分代币 | Ranked Double Down token | Ranked Double Down token / Double Down |  | term_ranked_double_down_token |
+| 天梯定位 | Ranked Roles | Ranked Roles / Role Queue |  | term_ranked_roles |
+| 增益状态 | buff | buff |  | term_buff |
+| 刷分 | win traders | win traders / win trading |  | term_win_traders |
+| 刀塔Plus | Dota Plus | Dota Plus |  | term_dota_plus |
+| 刀塔Plus挑战 | Dota Plus challenge | Dota Plus challenge |  | term_dota_plus_challenge |
+| 匹配系统 | Matchmaking | Matchmaking |  | term_matchmaking |
+| 巨齿鲨之颚 | Maw of the Megalodon | Maw of the Megalodon | 巨齿鲨之颚 | term_maw_of_the_megalodon |
+| 英雄池 | Hero Pool | Hero Pool |  | term_hero_pool |
+| 自定义游戏 | custom games | custom games / custom game |  | term_custom_games |
+| 快捷键 | hotkey | hotkey |  | term_hotkey |
+| 兵器库 | armory | armory |  | term_armory |
+| 交易冷却 | trade cooldown | trade cooldown |  | term_trade_cooldown |
+| 上架冷却 | Market Cooldown | Market Cooldown |  | term_market_cooldown |
+| 社区创意工坊 | Community Workshop | Community Workshop |  | term_community_workshop |
+| 载入画面 | loading screen | loading screen / loading screens |  | term_loading_screen |
+| 喷绘 | spray | spray / sprays / seasonal spray |  | term_spray |
+| 嘲讽动作 | taunt | taunt / taunts |  | term_taunt |
+| 语音台词 | voice line | voice line |  | term_voice_line |
+| 圣物 | relic | relic / relics |  | term_relic |
+| 支线任务 | sidequest | sidequest / sidequests |  | term_sidequest |
+| 打造系统 | crafting system | crafting system |  | term_crafting_system |
+| 置换 | trade up | trade up |  | term_trade_up |
+| 比赛历史 | match history | match history |  | term_match_history |
+| 输入延迟 | input lag | input lag |  | term_input_lag |
+| 游戏内预测 | in-game prediction | in-game prediction |  | term_in_game_prediction |
+| 赛季任务 | Seasonal Quest | Seasonal Quest / Seasonal Quests |  | term_seasonal_quest |
+| 公会奖励 | Guild Reward | Guild Reward / Guild Rewards |  | term_guild_reward |
+| 经典套装 | legacy set | legacy set / legacy sets |  | term_legacy_set |
+| 英雄饰品 | hero cosmetics | hero cosmetics |  | term_hero_cosmetics |
+| 小号 | smurf account | smurf account / smurf / smurfing / smurfs |  | term_smurf_account |
+| 大号 | main account | main account |  | term_main_account |
+| 高光时刻 | highlights | highlights / signature plays |  | term_highlights |
+| 背景故事 | backstory | backstory |  | term_backstory |
+| 刀塔漫谈 | Between the Lanes | Between the Lanes |  | term_between_the_lanes |
+| Dota 2 短片大赛 | Dota 2 Short Film Contest | Dota 2 Short Film Contest |  | term_dota_2_short_film_contest |
+| 自定义地图 | custom terrain | custom terrain / terrains |  | term_custom_terrain |
+| 地图兑换币 | Terrain Token | Terrain Token / terrain token | 地形兑换币 | term_terrain_token |
+| 云紫上品珍藏 | Tyrian Regalia | Tyrian Regalia / Tyrian Regalia treasure / The Tyrian Regalia | 云紫上品 | term_tyrian_regalia |
+| 礁石之界 | Reef's Edge | Reef's Edge / Reefs Edge |  | term_reefs_edge |
+| 不朽庭院 | Immortal Gardens | Immortal Gardens |  | term_immortal_gardens |
+| 夏令涤尘 | Summer Scrub | Summer Scrub / summer scrub | 夏令涤尘 | term_summer_scrub |
 | 国际邀请赛之路 | The Road to The International | The Road to The International |  | term_the_road_to_the_international |
 | 说明描述 | tooltip | tooltip |  | term_tooltip |
 | 痛苦魔方 | Tormentor | Tormentor / Tormentors | 魔方 / 焦哥 | term_tormentor |
 | 珍藏 | treasure | treasure | 珍藏 | term_treasure |
 | 宝藏 | Treasure Chest | Treasure Chest | 宝藏 | term_treasure_chest |
+| 惊世奇珍 | Trove of Terror | Trove of Terror | 惊世奇珍 | term_trove_of_terror |
 | 真实视域 | true sight | true sight | 真实视域 | term_true_sight |
 | 加速模式 | Turbo | Turbo / Turbo games / Turbo Mode |  | term_turbo |
 | 胜者组 | upper bracket | upper bracket |  | term_upper_bracket |
 | 智慧神符 | Wisdom Rune | Wisdom Rune / Wisdom Runes / Wisdom |  | term_wisdom_rune |
 | 创意工坊 | Workshop | Workshop |  | term_workshop |
+| 暗黑狂欢 | Dark Carnival | dark carnival | 暗黑嘉年华 / 黑暗嘉年华 |  |
+| 午夜逃亡 | Midnight Run | midnight run |  |  |
+| 糖果车 | Candyworks | candyworks / candy works | 糖果厂 / 糖果工坊 |  |
+| 机关人身心 | Automaton Persona | automaton persona / automaton | 自动机身心 / 机关人 |  |
+| 迷乱奇境 | Midway of Madness | midway of madness |  |  |
+| 混乱寰宇 | Cosmic Chaos | cosmic chaos | 暗黑狂欢最终幕 |  |
+| 窥命石 | Seeing Stone | seeing stone / seeing stones |  |  |
+| 密室礼包 II | Secret Rooms Pack II | secret rooms pack ii / secret rooms pack 2 / secret rooms pack | 密室包 II |  |
+| 木偶王 | The Puppet King | the puppet king / puppet king |  |  |
+| 科里奥克奇 | Cogliacci | cogliacci | 齿轮里亚奇 |  |
+| 暗黑狂欢防御塔 | Dark Carnival Tower | dark carnival tower / carnival tower |  |  |
+| 混乱寰宇小肉山 | Cosmic Chaos Baby Roshan | cosmic chaos baby roshan / baby roshan |  |  |
 
-## 英雄（127）
+## 英雄（128）
 
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
 | --- | --- | --- | --- | --- |
@@ -118,6 +258,7 @@
 | 祸乱之源 | Bane |  |  | npc_dota_hero_bane |
 | 蝙蝠骑士 | Batrider | bat | 蝙蝠 | npc_dota_hero_batrider |
 | 兽王 | Beastmaster | bst / beast |  | npc_dota_hero_beastmaster |
+| 贝格至友 | Bex & Bogg | Bex / Bogg / Bogg Shuggoth / Bex and Bogg | 小贝 | npc_dota_hero_bex |
 | 血魔 | Bloodseeker | bs | 血魔 | npc_dota_hero_bloodseeker |
 | 赏金猎人 | Bounty Hunter | bh | 赏金 | npc_dota_hero_bounty_hunter |
 | 酒仙 | Brewmaster | brew / panda |  | npc_dota_hero_brewmaster |
@@ -178,7 +319,7 @@
 | 娜迦海妖 | Naga Siren | Naga | 娜迦 / 小娜迦 | npc_dota_hero_naga_siren |
 | 自然先知 | Nature's Prophet | Furion | 先知 | npc_dota_hero_furion |
 | 瘟疫法师 | Necrophos | nec / Necro / Necrolyte | NEC / 死灵法 | npc_dota_hero_necrolyte |
-| 暗夜魔王 | Night Stalker | ns | 夜魔 | npc_dota_hero_night_stalker |
+| 暗夜魔王 | Night Stalker |  | 夜魔 | npc_dota_hero_night_stalker |
 | 司夜刺客 | Nyx Assassin | na / nyx | 小强 | npc_dota_hero_nyx_assassin |
 | 食人魔魔法师 | Ogre Magi | ogre | 蓝胖 | npc_dota_hero_ogre_magi |
 | 全能骑士 | Omniknight | omni | 全能 | npc_dota_hero_omniknight |
@@ -237,7 +378,7 @@
 | 冥魂大帝 | Wraith King | wk / Skeleton King | 骷髅王 | npc_dota_hero_skeleton_king |
 | 宙斯 | Zeus |  | 众神之王 | npc_dota_hero_zuus |
 
-## 物品（409）
+## 物品（538）
 
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
 | --- | --- | --- | --- | --- |
@@ -248,7 +389,7 @@
 | 阿哈利姆福佑 | Aghanim's Blessing |  |  | item_ultimate_scepter_2 |
 | 阿哈利姆福佑 - 肉山 | Aghanim's Blessing - Roshan |  |  | item_ultimate_scepter_roshan |
 | 阿哈利姆神杖 | Aghanim's Scepter | Aghanim's Scepter / Aghs / Scepter | A杖 | item_ultimate_scepter |
-| 魔晶 | Aghanim's Shard | Aghanim's Shard / Shard / Shards | 阿哈利姆魔晶 / 魔晶 | item_aghanims_shard |
+| 阿哈利姆魔晶 | Aghanim's Shard | Aghanim's Shard / Shard / Shards | 阿哈利姆魔晶 / 魔晶 | item_aghanims_shard |
 | 阿哈利姆魔晶 - 消耗品 | Aghanim's Shard - Consumable |  |  | item_aghanims_shard_roshan |
 | 警觉 | Alert |  |  | item_enhancement_alert |
 | 遗迹守护者 | Ancient Guardian |  |  | item_ancient_guardian |
@@ -306,7 +447,7 @@
 | 奶酪 | Cheese |  |  | item_cheese |
 | 碎裂背心 | Chipped Vest |  |  | item_chipped_vest |
 | 圆环 | Circlet |  |  | item_circlet |
-| 净化药水 | Clarity |  |  | item_clarity |
+| 净化药水 | Clarity |  | 小净化 | item_clarity |
 | 大剑 | Claymore |  |  | item_claymore |
 | 抗魔斗篷 | Cloak |  |  | item_cloak |
 | 火焰斗篷 | Cloak of Flames |  |  | item_cloak_of_flames |
@@ -424,13 +565,13 @@
 | 寒铁钢爪 | Iron Talon |  |  | item_iron_talon |
 | 铁树坚果 | Ironwood Nut |  |  | item_foragers_stats |
 | 铁树之木 | Ironwood Tree |  |  | item_ironwood_tree |
-| item_bottomless_chalice | item_bottomless_chalice |  |  | item_bottomless_chalice |
-| item_caster_rapier | item_caster_rapier |  |  | item_caster_rapier |
-| item_greater_mango | item_greater_mango |  |  | item_greater_mango |
-| item_horizon | item_horizon |  |  | item_horizon |
-| item_mechanical_arm | item_mechanical_arm |  |  | item_mechanical_arm |
-| item_miniboss_minion_summoner | item_miniboss_minion_summoner |  |  | item_miniboss_minion_summoner |
-| item_super_blink | item_super_blink |  |  | item_super_blink |
+|  | item_bottomless_chalice |  |  | item_bottomless_chalice |
+|  | item_caster_rapier |  |  | item_caster_rapier |
+|  | item_greater_mango |  |  | item_greater_mango |
+|  | item_horizon |  |  | item_horizon |
+|  | item_mechanical_arm |  |  | item_mechanical_arm |
+|  | item_miniboss_minion_summoner |  |  | item_miniboss_minion_summoner |
+|  | item_super_blink |  |  | item_super_blink |
 | 标枪 | Javelin |  |  | item_javelin |
 | 基迪花粉袋 | Jidi Pollen Bag |  |  | item_jidi_pollen_bag |
 | 慧光 | Kaya |  |  | item_kaya |
@@ -652,8 +793,137 @@
 | 怨灵之契 | Wraith Pact |  |  | item_wraith_pact |
 | 夜叉 | Yasha |  |  | item_yasha |
 | 慧夜对剑 | Yasha and Kaya |  |  | item_yasha_and_kaya |
+| 图纸（秘奥闪光） | Arcane Blink Recipe |  |  | item_recipe_arcane_blink |
+| 图纸（迅疾闪光） | Swift Blink Recipe |  |  | item_recipe_swift_blink |
+| 图纸（盛势闪光） | Overwhelming Blink Recipe |  |  | item_recipe_overwhelming_blink |
+| 图纸（魔杖） | Magic Wand Recipe |  |  | item_recipe_magic_wand |
+| 血腥投带 | Bloodslinger |  | 血弹 | item_bloodslinger |
+| 图纸（远行鞋） | Boots of Travel Recipe |  |  | item_recipe_travel_boots |
+| 图纸（灵匣） | Phylactery Recipe |  |  | item_recipe_phylactery |
+| 图纸（绝刃） | Khanda Recipe |  |  | item_recipe_angels_demise |
+| 图纸（双蛇杖） | Caduceus Recipe |  |  | item_recipe_caduceus |
+| 双蛇杖 | Caduceus |  |  | item_caduceus |
+| 图纸（迈达斯之手） | Hand of Midas Recipe |  |  | item_recipe_hand_of_midas |
+| 图纸（巫师之刃） | Witch Blade Recipe |  |  | item_recipe_witch_blade |
+| 图纸（护腕） | Bracer Recipe |  |  | item_recipe_bracer |
+| 图纸（怨灵系带） | Wraith Band Recipe |  |  | item_recipe_wraith_band |
+| 图纸（空灵挂件） | Null Talisman Recipe |  |  | item_recipe_null_talisman |
+| 图纸（梅肯斯姆） | Mekansm Recipe |  |  | item_recipe_mekansm |
+| 图纸（弗拉迪米尔的祭品） | Vladmir's Offering Recipe |  |  | item_recipe_vladmir |
+| 图纸（瑞斯图尔的奉献） | Ristul's Devotion Recipe |  |  | item_recipe_ristuls_devotion |
+| 瑞斯图尔的奉献 | Ristul's Devotion |  | 里斯图之虔诚 | item_ristuls_devotion |
+| 图纸（玄冥盾牌） | Buckler Recipe |  |  | item_recipe_buckler |
+| 图纸（王者之戒） | Ring of Basilius Recipe |  |  | item_recipe_ring_of_basilius |
+| 图纸（圣洁吊坠） | Holy Locket Recipe |  |  | item_recipe_holy_locket |
+| 图纸（洞察烟斗） | Pipe of Insight Recipe |  |  | item_recipe_pipe |
+| 图纸（影之灵龛） | Urn of Shadows Recipe |  |  | item_recipe_urn_of_shadows |
+| 图纸（恢复头巾） | Headdress Recipe |  |  | item_recipe_headdress |
+| 图纸（邪恶镰刀） | Scythe of Vyse Recipe |  |  | item_recipe_sheepstick |
+| 图纸（紫怨） | Orchid Malevolence Recipe |  |  | item_recipe_orchid |
+| 图纸（血棘） | Bloodthorn Recipe |  |  | item_recipe_bloodthorn |
+| 图纸（Eul的神圣法杖） | Eul's Scepter Recipe |  |  | item_recipe_cyclone |
+| 图纸（风之杖） | Wind Waker Recipe |  |  | item_recipe_wind_waker |
+| 图纸（以太透镜） | Aether Lens Recipe |  |  | item_recipe_aether_lens |
+| 图纸（原力法杖） | Force Staff Recipe |  |  | item_recipe_force_staff |
+| 图纸（飓风长戟） | Hurricane Pike Recipe |  |  | item_recipe_hurricane_pike |
+| 图纸（达贡之神力） | Dagon Recipe |  |  | item_recipe_dagon |
+| 达贡之神力 | Dagon |  |  | item_dagon |
+| 达贡之神力 | Dagon |  |  | item_dagon_2 |
+| 达贡之神力 | Dagon |  |  | item_dagon_3 |
+| 达贡之神力 | Dagon |  |  | item_dagon_4 |
+| 图纸（死灵书） | Necronomicon Recipe |  |  | item_recipe_necronomicon |
+| 死灵书 | Necronomicon |  |  | item_necronomicon |
+| 死灵书 | Necronomicon |  |  | item_necronomicon_2 |
+| 死灵书 | Necronomicon |  |  | item_necronomicon_3 |
+| 阿哈利姆福佑 | Aghanim's Blessing Recipe |  |  | item_recipe_ultimate_scepter_2 |
+| 图纸（刷新球） | Refresher Orb Recipe |  |  | item_recipe_refresher |
+| 图纸（强袭胸甲） | Assault Cuirass Recipe |  |  | item_recipe_assault |
+| 图纸（恐鳌之心） | Heart of Tarrasque Recipe |  |  | item_recipe_heart |
+| 图纸（黑皇杖） | Black King Bar Recipe |  |  | item_recipe_black_king_bar |
+| 图纸（希瓦的守护） | Shiva's Guard Recipe |  |  | item_recipe_shivas_guard |
+| 图纸（血精石） | Bloodstone Recipe |  |  | item_recipe_bloodstone |
+| 图纸（林肯法球） | Linken's Sphere Recipe |  |  | item_recipe_sphere |
+| 图纸（清莲宝珠） | Lotus Orb Recipe |  |  | item_recipe_lotus_orb |
+| 图纸（陨星锤） | Meteor Hammer Recipe |  |  | item_recipe_meteor_hammer |
+| 图纸（锻星炉） | Starforge Recipe |  |  | item_recipe_starforge |
+| 锻星炉 | Starforge |  | 星铸 | item_starforge |
+| 图纸（否决坠饰） | Nullifier Recipe |  |  | item_recipe_nullifier |
+| 图纸（永恒之盘） | Aeon Disk Recipe |  |  | item_recipe_aeon_disk |
+| 图纸（慧光） | Kaya Recipe |  |  | item_recipe_kaya |
+| 图纸（魂之灵瓮） | Spirit Vessel Recipe |  |  | item_recipe_spirit_vessel |
+| 图纸（精之灵器） | Essence Distiller Recipe |  |  | item_recipe_essence_distiller |
+| 图纸（赤红甲） | Crimson Guard Recipe |  |  | item_recipe_crimson_guard |
+| 图纸（刃甲） | Blade Mail Recipe |  |  | item_recipe_blade_mail |
+| 图纸（永世法衣） | Eternal Shroud Recipe |  |  | item_recipe_eternal_shroud |
+| 图纸（圣化护服） | Consecrated Wraps Recipe |  |  | item_recipe_consecrated_wraps |
+| 图纸（克莱拉牧杖） | Crella's Crozier Recipe |  |  | item_recipe_crellas_crozier |
+| 图纸（圣剑） | Divine Rapier Recipe |  |  | item_recipe_rapier |
+| 图纸（金箍棒） | Monkey King Bar Recipe |  |  | item_recipe_monkey_king_bar |
+| 图纸（辉耀） | Radiance Recipe |  |  | item_recipe_radiance |
+| 图纸（代达罗斯之殇） | Daedalus Recipe |  |  | item_recipe_greater_crit |
+| 图纸（碎颅锤） | Skull Basher Recipe |  |  | item_recipe_basher |
+| 图纸（狂战斧） | Battle Fury Recipe |  |  | item_recipe_bfury |
+| 图纸（幻影斧） | Manta Style Recipe |  |  | item_recipe_manta |
+| 图纸（水晶剑） | Crystalys Recipe |  |  | item_recipe_lesser_crit |
+| 图纸（魔龙枪） | Dragon Lance Recipe |  |  | item_recipe_dragon_lance |
+| 图纸（莫尔迪基安的臂章） | Armlet of Mordiggian Recipe |  |  | item_recipe_armlet |
+| 图纸（白银之锋） | Silver Edge Recipe |  |  | item_recipe_silver_edge |
+| 图纸（散慧对剑） | Kaya and Sange Recipe |  |  | item_recipe_kaya_and_sange |
+| 图纸（慧夜对剑） | Yasha and Kaya Recipe |  |  | item_recipe_yasha_and_kaya |
+| 图纸（撒旦之邪力） | Satanic Recipe |  |  | item_recipe_satanic |
+| 图纸（雷神之锤） | Mjollnir Recipe |  |  | item_recipe_mjollnir |
+| 图纸（斯嘉蒂之眼） | Eye of Skadi Recipe |  |  | item_recipe_skadi |
+| 图纸（散华） | Sange Recipe |  |  | item_recipe_sange |
+| 图纸（支配头盔） | Helm of the Dominator Recipe |  |  | item_recipe_helm_of_the_dominator |
+| 图纸（统御头盔） | Helm of the Overlord Recipe |  |  | item_recipe_helm_of_the_overlord |
+| 图纸（漩涡） | Maelstrom Recipe |  |  | item_recipe_maelstrom |
+| 图纸（缚灵索） | Gleipnir Recipe |  |  | item_recipe_gungir |
+| 图纸（夜叉） | Yasha Recipe |  |  | item_recipe_yasha |
+| 图纸（疯狂面具） | Mask of Madness Recipe |  |  | item_recipe_mask_of_madness |
+| 图纸（净魂之刃） | Diffusal Blade Recipe |  |  | item_recipe_diffusal_blade |
+| 图纸（散魂剑） | Disperser Recipe |  |  | item_recipe_disperser |
+| 图纸（虚灵之刃） | Ethereal Blade Recipe |  |  | item_recipe_ethereal_blade |
+| 图纸（灵魂之戒） | Soul Ring Recipe |  |  | item_recipe_soul_ring |
+| 图纸（奥术鞋） | Arcane Boots Recipe |  |  | item_recipe_arcane_boots |
+| 图纸（玲珑心） | Octarine Core Recipe |  |  | item_recipe_octarine_core |
+| 图纸（腐蚀之珠） | Orb of Corrosion Recipe |  |  | item_recipe_orb_of_corrosion |
+| 图纸（猎鹰战刃） | Falcon Blade Recipe |  |  | item_recipe_falcon_blade |
+| 图纸（巫师之刃） | Mage Slayer Recipe |  |  | item_recipe_mage_slayer |
+| 图纸（韧鼓） | Drum of Endurance Recipe |  |  | item_recipe_ancient_janggo |
+| 图纸（宽容之靴） | Boots of Bearing Recipe |  |  | item_recipe_boots_of_bearing |
+| 图纸（炎阳纹章） | Solar Crest Recipe |  |  | item_recipe_solar_crest |
+| 图纸（长盾） | Pavise Recipe |  |  | item_recipe_pavise |
+| 图纸（纷争面纱） | Veil of Discord Recipe |  |  | item_recipe_veil_of_discord |
+| 图纸（圣斧） | Parasma Recipe |  |  | item_recipe_devastator |
+| 图纸（卫士胫甲） | Guardian Greaves Recipe |  |  | item_recipe_guardian_greaves |
+| 图纸（阿托斯之棍） | Rod of Atos Recipe |  |  | item_recipe_rod_of_atos |
+| 图纸（寒铁钢爪） | Iron Talon Recipe |  |  | item_recipe_iron_talon |
+| 图纸（深渊之刃） | Abyssal Blade Recipe |  |  | item_recipe_abyssal_blade |
+| 图纸（天堂之戟） | Heaven's Halberd Recipe |  |  | item_recipe_heavens_halberd |
+| 图纸（破天之矛） | Skypiercer Recipe |  |  | item_recipe_skypiercer |
+| 破天之矛 | Skypiercer |  | 破天者 | item_skypiercer |
+| 图纸（静谧之鞋） | Tranquil Boots Recipe |  |  | item_recipe_tranquil_boots |
+| 图纸（微光披风） | Glimmer Cape Recipe |  |  | item_recipe_glimmer_cape |
+| 寂灭 | Stygian Desolator |  |  | item_stygian_desolator |
+| 图纸（三元重戟） | Trident Recipe |  |  | item_recipe_trident |
+| 图纸（天崩） | Recipe: Fallen Sky |  |  | item_recipe_fallen_sky |
+| 图纸（鱼叉） | Harpoon Recipe |  |  | item_recipe_harpoon |
+| 召回之石 | Stone of Recall |  | 回城石 | item_stone_of_recall |
+| 战斗号角 | Horn of Battle |  |  | item_horn_of_battle |
+| 大战斗号角 | Greater Horn of Battle |  |  | item_horn_of_battle_greater |
+| 图纸（行家阵列） | Specialist's Array Recipe |  |  | item_recipe_specialists_array |
+| 图纸（怪蛇之息） | Hydra's Breath Recipe |  |  | item_recipe_hydras_breath |
+| 虫巢思维头盔 | Helm of the Hivemind |  |  | item_helm_of_the_hivemind |
+| 超维视界怀表 | Claszian Timepiece |  | 克拉兹安时计 | item_claszian_timepiece |
+| 板砖 | Brick |  |  | item_brick |
+| 镇痛之钩 | Balmhook |  | 药钩 | item_balmhook |
+| 悬红 | Red Ledger |  |  | item_red_ledger |
+| 狂战士头巾 | Berserker's Hood |  | 狂战士兜帽 | item_berserkers_hood |
+| 邪恶药瓶 | Vile Phial |  | 恶毒药瓶 | item_vile_phial |
+| 虚无徽记 | Nothl Sigil |  | 诺斯尔印记 | item_nothl_sigil |
+| 莫尔迪基安的护足 | Sabatons of Mordiggian | Berserker's Sabatons / Berserkers Sabatons |  | item_berserkers_sabatons |
 
-## 技能（734）
+## 技能（741）
 
 ### 亚巴顿 / Abaddon
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
@@ -737,6 +1007,17 @@
 | 召唤猛禽 | Summon Raptors |  |  | beastmaster_summon_raptor |
 | 召唤刀背兽 | Summon Razorback |  |  | beastmaster_summon_razorback |
 | 野性之斧 | Wild Axes |  |  | beastmaster_wild_axes |
+
+### 贝格至友 / Bex & Bogg
+| 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
+| --- | --- | --- | --- | --- |
+| 寰宇魔物 | Cosmic Horrors |  |  | bex_cosmic_horrors |
+| 邪异之握 | Eldritch Grasp |  |  | bex_eldritch_grasp |
+| 鲸吞 | Engorge |  |  | bex_engorge |
+| 疯狂之渊 | Mouth of Madness |  |  | bex_madness |
+| 舒格斯尖啸 | Shriek of Shuggoth |  |  | bex_shriek |
+| 彼端触须 | Tendril from Beyond |  |  | bex_tendril |
+| 神嚎之沌 | The Howling Mass |  |  | bex_howling_mass |
 
 ### 血魔 / Bloodseeker
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
@@ -1282,7 +1563,7 @@
 ### 齐天大圣 / Monkey King
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
 | --- | --- | --- | --- | --- |
-| 棒击大地 | Boundless Strike |  |  | monkey_king_boundless_strike |
+| 擎天一击 | Boundless Strike |  |  | monkey_king_boundless_strike |
 | 出神入化 | Changing of the Guard |  |  | monkey_king_transfiguration |
 | 如意棒法 | Jingu Mastery |  |  | monkey_king_jingu_mastery |
 | 七十二变 | Mischief |  |  | monkey_king_mischief |
@@ -1322,7 +1603,7 @@
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
 | --- | --- | --- | --- | --- |
 | 青森诅咒 | Curse of the Oldgrowth |  |  | furion_curse_of_the_forest |
-| 自然的呼唤 | Nature's Call |  |  | furion_force_of_nature |
+| 自然感召 | Nature's Call |  |  | furion_force_of_nature |
 | 丛林之魂 | Spirit of the Forest |  |  | furion_spirit_of_the_forest |
 | 发芽 | Sprout |  |  | furion_sprout |
 | 传送 | Teleportation |  | 飞 | furion_teleportation |
@@ -1528,7 +1809,7 @@
 | 腐尸毒 | Caustic Finale |  |  | sandking_caustic_finale |
 | 地震 | Epicenter |  |  | sandking_epicenter |
 | 沙尘暴 | Sand Storm |  |  | sandking_sand_storm |
-| 尾刺 | Stinger |  |  | sandking_scorpion_strike |
+| 尾螫 | Stinger |  |  | sandking_scorpion_strike |
 
 ### 暗影恶魔 / Shadow Demon
 | 中文正式名 | 英文正式名 | 英文别名/缩写 | 中文别名 | 内部名 |
@@ -1896,3 +2177,88 @@
 | 雷云 | Nimbus |  |  | zuus_cloud |
 | 静电场 | Static Field |  |  | zuus_static_field |
 | 雷神之怒 | Thundergod's Wrath |  |  | zuus_thundergods_wrath |
+
+
+## 英雄技能与天赋（1）
+
+> 数值与描述直接取自官方 datafeed。描述中的 `%placeholder%`、天赋中的 `{s:bonus_*}` 为官方占位符（随等级/命石变化），具体数值见每项技能下的「数值」行或游戏内。
+
+### 贝格至友 / Bex & Bogg
+
+- 内部名：`npc_dota_hero_bex` ｜ 技能 7 个 ｜ 天赋 8 个 ｜ 主属性：智力 ｜ 定位：小贝和波格用抓握的触须和啃咬的肉团让敌人陷入疯狂，然后合体变成一个翻滚嚎叫的恐怖杀戮之球，将敌人整个吞噬。
+- 别名：小贝 ｜ Bex / Bogg / Bogg Shuggoth / Bex and Bogg
+
+#### 寰宇魔物 / Cosmic Horrors（基础技能）
+
+- 内部名：`bex_cosmic_horrors` ｜ 冷却 16 ｜ 魔法消耗 90/110/130/150 ｜ 施法距离 900
+- 中文描述：波格·舒格斯向目标区域吐出一团粘液。粘液会对每个受影响的敌人施加缠绕、造成伤害、施加疯狂、并生成一个不可控制的寰宇魔物。 寰宇魔物的攻击造成魔法伤害并施加疯狂。它们拥有小贝%horror_resistance_share_percent%%%的护甲和魔法抗性。
+- 英文原文：Bogg Shuggoth expels a glob at the targeted area. The glob roots, deals damage, applies Madness, and spawns an uncontrollable Cosmic Horror for each affected enemy. Cosmic Horror attacks deal magic damage and apply Madness. They have %horror_resistance_share_percent%%% of Bex's armor and magic resistance.
+- 数值：作用范围： 275 ｜ 冲击伤害： 50/75/100/125 ｜ 击中疯狂值： 8 ｜ 缠绕持续时间： 1/1.5/2/2.5 ｜ 魔物持续时间： 14
+- 备注：每个寰宇魔物会优先攻击其出生位置所在的敌人。优先目标不可用时，他们会优先攻击附近的英雄。
+- 备注：Structures are the lowest priority. Horrors deal %building_damage_multiplier%%% damage to structures.
+- 魔晶升级：增加寰宇魔物的持续时间。寰宇魔物死亡时会分裂成两个低阶寰宇魔物。低阶寰宇魔物拥有%horror_lesser_health_percent%%%生命值，造成%horror_lesser_health_percent%%%伤害，每次攻击造成 %horror_lesser_madness_on_hit%点疯狂值。
+
+#### 邪异之握 / Eldritch Grasp（基础技能）
+
+- 内部名：`bex_eldritch_grasp` ｜ 冷却 26/22/18/14 ｜ 魔法消耗 80/90/100/110 ｜ 施法距离 700
+- 中文描述：小贝在一个友方单位或建筑周围召唤出触须，抓住附近所有敌人。触须会使敌人显形并造成减速，同时持续造成伤害并施加疯狂值。移动超过%latch_range%距离后可以挣脱触手。 经过一定延迟后，触须会把抓住的单位拉向该友军，撞击时造成伤害并施加疯狂值。
+- 英文原文：Bex manifests tentacles around an allied unit or building, grabbing all nearby enemies. The tentacles reveal and slow enemies while dealing damage and applying Madness over time. Tentacles can be snapped by moving more than %latch_range% units away. After a delay, the tentacles pull grabbed units to the ally, dealing damage and applying Madness on impact.
+- 数值：拉拽延迟： 3 ｜ 作用范围： 425/475/525/575 ｜ 每秒伤害： 10/15/20/25 ｜ 每秒疯狂值： 4 ｜ 拉拽伤害： 60/90/120/150 ｜ 拉拽疯狂值： 14 ｜ 移动速度减缓： 25/30/35/40
+
+#### 舒格斯尖啸 / Shriek of Shuggoth（基础技能）
+
+- 内部名：`bex_shriek` ｜ 冷却 21/18/15/12 ｜ 魔法消耗 100/110/120/130 ｜ 施法距离 1100
+- 中文描述：持续施法 - 波格·舒格斯向锥形区域尖啸，造成伤害并施加疯狂值。持续施法期间，小贝会被缴械，但可以缓慢转身。 在神嚎之沌期间，该技能变为无目标技能，贝格至友会在自身周围区域内尖啸。
+- 英文原文：CHANNELED - Bogg Shuggoth screams in a cone, dealing damage and applying Madness. While channeling, Bex is disarmed but can turn slowly. During The Howling Mass this ability becomes No Target and Bex & Bogg shriek in an area around them.
+- 数值：每秒造成伤害： 50/100/150/200 ｜ 每秒疯狂值： 20 ｜ 神嚎之沌作用范围： 550 ｜ 持续施法时间： 4
+
+#### 彼端触须 / Tendril from Beyond（基础技能 · 阿哈利姆神杖）
+
+- 内部名：`bex_tendril` ｜ 冷却 60 ｜ 魔法消耗 250 ｜ 施法距离 900
+- 中文描述：小贝召唤暗黑古神的力量，召唤一条无法控制的巨大触手。触手会沿直线猛击，造成伤害，施加疯狂值，并短暂减速敌人。
+- 英文原文：Bex calls upon the powers of the Dark Old Ones to summon a massive uncontrollable tentacle. The tentacle slams down in a line, dealing damage, applying Madness, and briefly slowing enemies.
+- 数值：生命格数： 15 ｜ 攻击频率： 1.5 ｜ 伤害： 350 ｜ 攻击距离： 800 ｜ 疯狂值： 15 ｜ 减速持续时间： 0.25 ｜ 减速： -100 ｜ 持续时间： 22
+- 备注：触手会攻击范围内疯狂值最高的目标。
+- 备注：非英雄单位和幻象对触手造成25%伤害。可以对其施放邪异之握。
+- 备注：触手拥有脆弱分格生命：近战英雄和肉山每次攻击移除2格。
+
+#### 神嚎之沌 / The Howling Mass（终极技能）
+
+- 内部名：`bex_howling_mass` ｜ 冷却 110/100/90 ｜ 魔法消耗 200/275/350
+- 中文描述：小贝和波格·舒格斯融合成一个滚动的魔物，获得全伤害护盾，移动无视地形，还有%slow_resistance%%%减速抗性。 魔物会啃咬附近敌人，持续造成伤害并施加疯狂值。 小贝的技能在神嚎之沌期间可以施放，并且神嚎之沌可以额外使用鲸吞技能，吞灭附近敌人。
+- 英文原文：Bex & Bogg Shuggoth merge into a rolling horror, gaining an all-damage barrier, free pathing, and %slow_resistance%%% slow resistance. They chew on nearby enemies, dealing damage and applying Madness over time. Bex's abilities can be cast during The Howling Mass, and additionally The Howling Mass can activate Engorge to consume nearby enemies.
+- 数值：持续时间： 12/13/14 ｜ 护盾： 600/1200/1800 ｜ 每秒伤害： 100/140/180 ｜ 伤害范围： 250 ｜ 每秒疯狂值： 18/20/22
+- 魔晶升级：小贝和波格·舒格斯在神嚎之沌期间每失去%horror_release_threshold%点护盾就会释放一只寰宇魔物。
+
+#### 鲸吞 / Engorge（终极技能）
+
+- 内部名：`bex_engorge` ｜ 冷却 30 ｜ 魔法消耗 100
+- 中文描述：贝格至友吞掉附近所有敌方单位。吞下的敌人处于被控制且无敌的状态。 被消化一部分后，吞下的单位会朝着神嚎之沌移动的方向以锥形范围被吐出。吐出时造成伤害并施加疯狂值。
+- 英文原文：Bex & Bogg engorge themselves by consuming all nearby enemy units. Enemies are disabled and invulnerable. After being partially digested, swallowed units are disgorged in a cone in the direction The Howling Mass is moving. Ejection inflicts damage and Madness.
+- 数值：范围： 350 ｜ 持续时间： 2 ｜ 伤害： 150/225/300 ｜ 疯狂值： 25
+- 备注：如果贝格至友在0.05秒内移动超过425距离，受害者会被提前吐出。
+
+#### 疯狂之渊 / Mouth of Madness（先天技能）
+
+- 内部名：`bex_madness`
+- 中文描述：小贝和波格·舒格斯的攻击和技能会对敌方英雄施加疯狂值。达到%max_madness%点疯狂值的英雄会开始发狂。 发狂的英雄获得攻击距离、攻击速度和移动速度，并且自动攻击附近的友方英雄，附近没有友军时攻击自己。 强制攻击造成%attack_damage_pct%%%伤害，加上额外魔法伤害，并同样施加疯狂值。
+- 英文原文：Bex and Bogg Shuggoth's attacks and abilities apply Madness to enemy heroes. Heroes that reach %max_madness% Madness are driven Mad. Mad heroes gain attack range, attack speed, and movement speed, and automatically attack the nearest allied hero, or themselves if no ally is nearby. Forced attacks deal %attack_damage_pct%%% damage plus bonus magic damage, and also apply Madness.
+- 数值：持续时间： 2.5 ｜ 小贝攻击疯狂值： 5 ｜ 发狂单位攻击疯狂值： 10 ｜ 攻击速度： 150 ｜ BONUS ATTACK RANGE: 150 ｜ 最小攻击距离： 600 ｜ 额外魔法伤害： 20 ｜ BONUS MOVEMENT SPEED: 35
+- 备注：累积的疯狂值和完全的发狂状态可以被强驱散效果移除。
+- 备注：被鲸吞时疯狂值的持续时间会延长。
+- 备注：发狂的近战英雄会使用远程攻击。
+- 备注：Bex & Bogg cannot be affected by Madness.
+
+**天赋**
+
+| 等级 | 中文 | 英文 | 内部名 |
+| --- | --- | --- | --- |
+| 10 | -{s:bonus_AbilityCooldown}秒 寰宇魔物冷却 | -{s:bonus_AbilityCooldown}s Cosmic Horrors Cooldown | special_bonus_unique_bex_cosmic_horrors_cooldown |
+| 10 | +{s:bonus_tentacle_range} 邪异之握范围 | +{s:bonus_tentacle_range} Eldritch Grasp Radius | special_bonus_unique_bex_eldritch_grasp_radius |
+| 15 | +{s:bonus_horror_health} 寰宇魔物生命 | +{s:bonus_horror_health} Cosmic Horror Health | special_bonus_unique_bex_cosmic_horrors_health |
+| 15 | -{s:bonus_AbilityCooldown}秒 神嚎之沌冷却 | -{s:bonus_AbilityCooldown}s The Howling Mass Cooldown | special_bonus_unique_bex_howling_mass_cooldown |
+| 20 | 每点疯狂值-{s:bonus_magic_resist_debuff_per_stack}% 魔法抗性 | -{s:bonus_magic_resist_debuff_per_stack}% Magic Resist per Madness stack | special_bonus_unique_bex_madness_magic_resist_debuff_per_stack |
+| 20 | 鲸吞一名英雄增加{s:bonus_shield_per_hero} 神嚎之沌护盾 | Engorge adds {s:bonus_shield_per_hero} Howling Mass barrier per hero | special_bonus_unique_bex_engorge_shield_per_hero |
+| 25 | +{s:bonus_horror_speed}/{s:bonus_horror_attack_speed} 寰宇魔物移速/攻速 | +{s:bonus_horror_speed} Cosmic Horror Movespeed / +{s:bonus_horror_attack_speed} Attack Speed | special_bonus_unique_bex_horror_haste |
+| 25 | +{s:bonus_debuff_duration}秒 疯狂值持续时间 | +{s:bonus_debuff_duration}s Madness Duration | special_bonus_unique_bex_madness_debuff_duration |
+

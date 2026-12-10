@@ -96,6 +96,21 @@
     "chinese_aliases": []
   },
   {
+    "id": 150,
+    "internal_name": "npc_dota_hero_bex",
+    "english_name": "Bex & Bogg",
+    "chinese_name": "贝格至友",
+    "english_aliases": [
+      "Bex",
+      "Bogg",
+      "Bogg Shuggoth",
+      "Bex and Bogg"
+    ],
+    "chinese_aliases": [
+      "小贝"
+    ]
+  },
+  {
     "id": 4,
     "internal_name": "npc_dota_hero_bloodseeker",
     "english_name": "Bloodseeker",

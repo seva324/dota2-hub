@@ -578,6 +578,90 @@
     "chinese_aliases": []
   },
   {
+    "id": 1968,
+    "internal_name": "bex_cosmic_horrors",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "Cosmic Horrors",
+    "chinese_name": "寰宇魔物",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1970,
+    "internal_name": "bex_eldritch_grasp",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "Eldritch Grasp",
+    "chinese_name": "邪异之握",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1967,
+    "internal_name": "bex_engorge",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "Engorge",
+    "chinese_name": "鲸吞",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1971,
+    "internal_name": "bex_madness",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "Mouth of Madness",
+    "chinese_name": "疯狂之渊",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1964,
+    "internal_name": "bex_shriek",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "Shriek of Shuggoth",
+    "chinese_name": "舒格斯尖啸",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1972,
+    "internal_name": "bex_tendril",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "Tendril from Beyond",
+    "chinese_name": "彼端触须",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
+    "id": 1966,
+    "internal_name": "bex_howling_mass",
+    "hero_id": 150,
+    "hero_internal_name": "npc_dota_hero_bex",
+    "hero_english_name": "Bex & Bogg",
+    "hero_chinese_name": "贝格至友",
+    "english_name": "The Howling Mass",
+    "chinese_name": "神嚎之沌",
+    "english_aliases": [],
+    "chinese_aliases": []
+  },
+  {
     "id": 5016,
     "internal_name": "bloodseeker_blood_bath",
     "hero_id": 4,
@@ -4517,9 +4601,11 @@
     "hero_english_name": "Monkey King",
     "hero_chinese_name": "齐天大圣",
     "english_name": "Boundless Strike",
-    "chinese_name": "棒击大地",
+    "chinese_name": "擎天一击",
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "source": "datafeed:abilitylist:schinese",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 1627,
@@ -4805,9 +4891,11 @@
     "hero_english_name": "Nature's Prophet",
     "hero_chinese_name": "自然先知",
     "english_name": "Nature's Call",
-    "chinese_name": "自然的呼唤",
+    "chinese_name": "自然感召",
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "source": "datafeed:abilitylist:schinese",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 1298,
@@ -6288,9 +6376,11 @@
     "hero_english_name": "Sand King",
     "hero_chinese_name": "沙王",
     "english_name": "Stinger",
-    "chinese_name": "尾刺",
+    "chinese_name": "尾螫",
     "english_aliases": [],
-    "chinese_aliases": []
+    "chinese_aliases": [],
+    "source": "datafeed:abilitylist:schinese",
+    "verified_at": "2026-11-22"
   },
   {
     "id": 916,

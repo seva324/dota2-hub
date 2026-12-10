@@ -1,13 +1,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import manualAliases from '../resources/dota-glossary/manual-aliases.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(ROOT, 'resources', 'dota-glossary');
 const CACHE_DIR = path.join(DATA_DIR, 'source-cache');
+const KIT_DIR = path.join(DATA_DIR, 'hero-kits');
 const DOC_PATH = path.join(ROOT, 'docs', 'dota-translation-glossary.md');
 
 const OFFICIAL_BASE = 'https://www.dota2.com/datafeed';
@@ -386,6 +387,119 @@ function resolveManualEntryKeySafe(entity, manualGroup = {}) {
   return null;
 }
 
+function loadHeroKits() {
+  if (!fs.existsSync(KIT_DIR)) return [];
+  return fs
+    .readdirSync(KIT_DIR)
+    .filter((name) => name.endsWith('.json'))
+    .map((name) => JSON.parse(fs.readFileSync(path.join(KIT_DIR, name), 'utf8')))
+    .sort((a, b) => String(a.english_name).localeCompare(String(b.english_name), 'en'));
+}
+
+const ABILITY_TYPE_LABELS = {
+  0: '基础技能',
+  1: '终极技能',
+  2: '天赋',
+  3: '属性',
+};
+
+const PRIMARY_ATTR_LABELS = {
+  0: '力量',
+  1: '敏捷',
+  2: '智力',
+  3: '全才',
+};
+
+function flattenText(value = '') {
+  return String(value || '')
+    .replace(/<br\s*\/?>/gi, ' ')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function formatKitValues(values = []) {
+  const numbers = (Array.isArray(values) ? values : [])
+    .map((value) => (Number.isFinite(Number(value)) ? Number(Number(value).toFixed(3)) : null))
+    .filter((value) => value !== null);
+  if (!numbers.length) return '';
+  return numbers.join('/');
+}
+
+function renderKitSections(heroKits = []) {
+  const sections = [];
+  for (const kit of heroKits) {
+    const abilityCount = (kit.abilities || []).length;
+    const talentCount = (kit.talents || []).length;
+    const primaryAttr = PRIMARY_ATTR_LABELS[Number(kit.stats?.primary_attr)] || '';
+    const meta = [
+      `内部名：\`${kit.internal_name}\``,
+      `技能 ${abilityCount} 个`,
+      `天赋 ${talentCount} 个`,
+      primaryAttr ? `主属性：${primaryAttr}` : '',
+      kit.hype?.chinese ? `定位：${flattenText(kit.hype.chinese)}` : '',
+    ].filter(Boolean);
+
+    sections.push(`### ${kit.chinese_name} / ${kit.english_name}`);
+    sections.push('');
+    sections.push(`- ${meta.join(' ｜ ')}`);
+    const aliasZh = (kit.aliases?.chinese || []).join(' / ');
+    const aliasEn = (kit.aliases?.english || []).join(' / ');
+    if (aliasZh || aliasEn) {
+      sections.push(`- 别名：${aliasZh || '—'}${aliasEn ? ` ｜ ${aliasEn}` : ''}`);
+    }
+    sections.push('');
+
+    for (const ability of kit.abilities || []) {
+      const labels = ability.is_innate
+        ? ['先天技能']
+        : [ABILITY_TYPE_LABELS[Number(ability.type)] || '技能'];
+      if (ability.granted_by === 'aghanims_scepter') labels.push('阿哈利姆神杖');
+      if (ability.granted_by === 'aghanims_shard') labels.push('阿哈利姆魔晶');
+      const cost = [];
+      if (ability.cooldown) cost.push(`冷却 ${ability.cooldown}`);
+      if (ability.mana_cost) cost.push(`魔法消耗 ${ability.mana_cost}`);
+      if (ability.cast_range) cost.push(`施法距离 ${ability.cast_range}`);
+
+      sections.push(`#### ${ability.chinese_name} / ${ability.english_name}（${labels.join(' · ')}）`);
+      sections.push('');
+      sections.push(`- 内部名：\`${ability.internal_name}\`${cost.length ? ` ｜ ${cost.join(' ｜ ')}` : ''}`);
+      if (ability.chinese_description) sections.push(`- 中文描述：${flattenText(ability.chinese_description)}`);
+      if (ability.english_description) sections.push(`- 英文原文：${flattenText(ability.english_description)}`);
+
+      const valueLine = (ability.values || [])
+        .map((row) => {
+          const heading = row.heading_zh || row.heading;
+          return heading && row.values?.length ? `${heading} ${formatKitValues(row.values)}` : '';
+        })
+        .filter(Boolean)
+        .join(' ｜ ');
+      if (valueLine) sections.push(`- 数值：${valueLine}`);
+
+      for (const note of ability.notes || []) {
+        if (note?.chinese) sections.push(`- 备注：${flattenText(note.chinese)}`);
+        else if (note?.english) sections.push(`- 备注（英文原文）：${flattenText(note.english)}`);
+      }
+      if (ability.shard?.chinese) sections.push(`- 魔晶升级：${flattenText(ability.shard.chinese)}`);
+      if (ability.scepter?.chinese) sections.push(`- 神杖升级：${flattenText(ability.scepter.chinese)}`);
+      sections.push('');
+    }
+
+    if (talentCount) {
+      sections.push('**天赋**');
+      sections.push('');
+      sections.push(renderTable(kit.talents || [], [
+        { label: '等级', render: (row) => row.level },
+        { label: '中文', render: (row) => row.chinese_name },
+        { label: '英文', render: (row) => row.english_name },
+        { label: '内部名', render: (row) => row.internal_name },
+      ]));
+      sections.push('');
+    }
+  }
+  return sections;
+}
+
 function renderTable(rows, columns) {
   const header = `| ${columns.map((column) => column.label).join(' | ')} |`;
   const divider = `| ${columns.map(() => '---').join(' | ')} |`;
@@ -393,7 +507,7 @@ function renderTable(rows, columns) {
   return [header, divider, ...body].join('\n');
 }
 
-function renderMarkdown(glossary) {
+export function renderMarkdown(glossary, heroKits = []) {
   const termRows = renderTable(glossary.terms, [
     { label: '中文正式名', render: (row) => row.chinese_name },
     { label: '英文正式名', render: (row) => row.english_name },
@@ -447,12 +561,14 @@ function renderMarkdown(glossary) {
     '## 推荐维护策略',
     '',
     '- **主数据源**：`resources/dota-glossary/*.json`（脚本可直接读取，适合喂给 LLM 或做后处理）',
+    '- **英雄技能详情**：`resources/dota-glossary/hero-kits/*.json`（技能描述、升级与天赋，来自官方 datafeed）',
     '- **人工查阅视图**：本 Markdown 文档（由脚本生成，方便肉眼检查）',
-    '- **更新命令**：`node scripts/sync-dota-translation-glossary.mjs`',
+    '- **更新命令**：`node scripts/sync-dota-translation-glossary.mjs`（全量）/ `node scripts/glossary-upsert-hero.mjs --hero <id>`（单个英雄）',
     '',
     '## 数据来源',
     '',
     '- 官方名称：Dota 2 官方 datafeed（heroes / items / abilities，英文 + 简体中文）',
+    '- 英雄技能与天赋：Dota 2 官方 datafeed（herodata，英文 + 简体中文）',
     '- 英文英雄简称：Liquipedia《List of Abbreviations》',
     '- 中文别名与社区优先叫法：仓库内人工维护的 `resources/dota-glossary/manual-aliases.mjs`',
     '',
@@ -471,6 +587,16 @@ function renderMarkdown(glossary) {
     `## 技能（${glossary.abilities.length}）`,
     '',
     ...abilitySections,
+    ...(heroKits.length
+      ? [
+          '',
+          `## 英雄技能与天赋（${heroKits.length}）`,
+          '',
+          '> 数值与描述直接取自官方 datafeed。描述中的 `%placeholder%`、天赋中的 `{s:bonus_*}` 为官方占位符（随等级/命石变化），具体数值见每项技能下的「数值」行或游戏内。',
+          '',
+          ...renderKitSections(heroKits),
+        ]
+      : []),
   ].join('\n');
 }
 
@@ -481,6 +607,7 @@ function writeJson(fileName, data) {
 function main() {
   fs.mkdirSync(DATA_DIR, { recursive: true });
   const glossary = buildGlossary();
+  const heroKits = loadHeroKits();
   const metadata = {
     generated_at: new Date().toISOString(),
     sources: OFFICIAL_SOURCES,
@@ -489,6 +616,7 @@ function main() {
       heroes: glossary.heroes.length,
       items: glossary.items.length,
       abilities: glossary.abilities.length,
+      heroKits: heroKits.length,
     },
   };
 
@@ -497,10 +625,12 @@ function main() {
   writeJson('items.json', glossary.items);
   writeJson('abilities.json', glossary.abilities);
   writeJson('metadata.json', metadata);
-  fs.writeFileSync(DOC_PATH, `${renderMarkdown(glossary)}\n`, 'utf8');
+  fs.writeFileSync(DOC_PATH, `${renderMarkdown(glossary, heroKits)}\n`, 'utf8');
 
-  console.log(`Wrote glossary: heroes=${glossary.heroes.length}, items=${glossary.items.length}, abilities=${glossary.abilities.length}`);
+  console.log(`Wrote glossary: heroes=${glossary.heroes.length}, items=${glossary.items.length}, abilities=${glossary.abilities.length}, heroKits=${heroKits.length}`);
   console.log(`Docs: ${path.relative(ROOT, DOC_PATH)}`);
 }
 
-main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  main();
+}
