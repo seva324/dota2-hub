@@ -1,0 +1,43 @@
+name: Glossary Drift
+
+# glossary 与官方 datafeed 的一致性检查。
+# - 改动 glossary / 相关脚本的 PR：只提示（不阻塞），因为 Valve 随时可能改 datafeed
+# - 每周一 + 手动触发：失败即告警，提示有人该跑 --fix 了
+on:
+  pull_request:
+    paths:
+      - 'resources/dota-glossary/**'
+      - 'docs/dota-translation-glossary.md'
+      - 'scripts/verify-glossary-names.mjs'
+      - 'scripts/sync-dota-translation-glossary.mjs'
+      - 'scripts/glossary-upsert-hero.mjs'
+      - '.github/workflows/glossary-drift.yml'
+  schedule:
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # 脚本只用 node 内置模块（fetch / fs），无需 npm ci
+      - name: Compare glossary with official datafeed
+        id: verify
+        continue-on-error: ${{ github.event_name == 'pull_request' }}
+        run: node scripts/verify-glossary-names.mjs
+
+      - name: Hint how to fix
+        if: steps.verify.outcome == 'failure'
+        run: |
+          echo "::notice::glossary 与官方 datafeed 有漂移。本地执行 npm run glossary:fix 后提交，即可写回官方中文名。"
